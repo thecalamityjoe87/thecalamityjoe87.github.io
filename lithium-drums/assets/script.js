@@ -65,7 +65,7 @@
   // --- Sound presets: filter by style, like the Grooves page's chips ---
   (function(){
     var chips = Array.prototype.slice.call(document.querySelectorAll('.preset-filter .chip-btn'));
-    var cards = Array.prototype.slice.call(document.querySelectorAll('.preset-card'));
+    var groups = Array.prototype.slice.call(document.querySelectorAll('.preset-group'));
     chips.forEach(function(chip){
       chip.addEventListener('click', function(){
         var f = chip.getAttribute('data-filter');
@@ -74,8 +74,9 @@
           c.classList.toggle('active', on);
           c.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
-        cards.forEach(function(card){
-          card.hidden = !(f === 'all' || card.getAttribute('data-group') === f);
+        if(groups.length) groups[0].parentNode.classList.toggle('filtered', f !== 'all');
+        groups.forEach(function(group){
+          group.hidden = !(f === 'all' || group.getAttribute('data-group') === f);
         });
       });
     });

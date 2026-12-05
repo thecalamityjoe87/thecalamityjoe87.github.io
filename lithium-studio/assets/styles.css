@@ -1,5 +1,5 @@
 :root{
-  /* Colours come from the app's theme (src/ui/theme/Theme.cpp), shared with Lithium Drums */
+  /* Colors come from the app's theme (src/ui/theme/Theme.cpp), shared with Lithium Drums */
   --bg:#0e1318;             /* windowBg */
   --bg-deep:#0a0e12;        /* titleBarBg / wells */
   --panel:#141b22;          /* toolbarBg / dialogBg */
@@ -14,7 +14,7 @@
   --accent:#3cc4d6;         /* accent: the playhead's cyan */
   --on-accent:#06191c;
   --record:#f07167;
-  /* the track family colours, for small touches */
+  /* the track family colors, for small touches */
   --t-drums:#d968e0;
   --t-audio:#f98d4e;
   --t-strings:#f57cb3;
@@ -265,7 +265,7 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 .arr-name{display:flex;flex-direction:column;min-width:0;font-size:0.92rem;font-weight:600;white-space:nowrap}
 .arr-name small{font-family:var(--mono);font-weight:400;font-size:0.7rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis}
 
-/* a region: a coloured name bar over a faint body, like the app's */
+/* a region: a colored name bar over a faint body, like the app's */
 .region{
   position:absolute;top:6px;bottom:6px;left:calc(var(--s) * 100% / var(--bars) + 1px);width:calc(var(--l) * 100% / var(--bars) - 3px);
   display:flex;flex-direction:column;padding:0;border-radius:5px;overflow:hidden;cursor:pointer;font:inherit;text-align:left;
@@ -404,7 +404,7 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 .showcase-row.compact .showcase-media{flex:0 1 46%;max-width:560px}
 .showcase-row.compact .showcase-text{flex:0 1 440px}
 
-/* a wide strip of the bottom panel, centred under its text */
+/* a wide strip of the bottom panel, centered under its text */
 .showcase-feature{padding:52px 0;text-align:center}
 .showcase-feature .showcase-text{max-width:660px;margin:0 auto 34px}
 .showcase-feature .showcase-media{max-width:1100px;margin:0 auto}

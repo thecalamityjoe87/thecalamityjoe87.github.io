@@ -43,7 +43,7 @@
 
   <main class="wrap content" id="home">
     <section class="hero">
-      <span class="badge hero-in" style="--hero-delay:0s"><span class="dot" aria-hidden="true"></span><span class="mono">v0.9.7</span> Early software</span>
+      <span class="badge hero-in" style="--hero-delay:0s"><span class="dot" aria-hidden="true"></span><span class="mono">v0.9.8</span> Current release</span>
       <h1 class="hero-in" style="--hero-delay:.08s"><span>Real drums.</span> <em>Your e-kit.</em> <span>Free and open source.</span></h1>
       <p class="lead hero-in" style="--hero-delay:.16s"><strong>A free, open-source acoustic drum sampler.</strong> Real multi-mic recordings of real kits, sound presets ready for a song, a mixer and effects to shape them, and 1,150 grooves played by human drummers, in your DAW or on its own.</p>
 
@@ -247,194 +247,238 @@
         <button type="button" class="chip-btn" data-filter="Blues" aria-pressed="false">Blues <span class="mono">1</span></button>
         <button type="button" class="chip-btn" data-filter="Americana" aria-pressed="false">Americana <span class="mono">1</span></button>
       </div>
-      <ul class="preset-grid reveal" id="preset-grid">
-          <li class="preset-card" data-group="Rock" style="--tc:var(--g-kick)">
-            <span class="preset-style">Rock</span>
-            <h3>Arena Thunder</h3>
-            <p>Stadium rock: a punchy kick, a fat snare in a plate, long low toms and crushed room mics, glued and taped.</p>
-            <span class="preset-kit">CrocellKit</span>
-          </li>
-          <li class="preset-card" data-group="Rock" style="--tc:var(--g-kick)">
-            <span class="preset-style">Rock</span>
-            <h3>Garage Riot</h3>
-            <p>Raw and trashy: everything a little driven, loud overheads, a snare that cracks, a concrete garage around it and a smashed bus underneath.</p>
-            <span class="preset-kit">Big Rusty Drums</span>
-          </li>
-          <li class="preset-card" data-group="Rock" style="--tc:var(--g-kick)">
-            <span class="preset-style">Rock</span>
-            <h3>Stone Hall</h3>
-            <p>Seventies hard rock in a big hall: the open kick tuned down and tightened, maple toms tuned down and left to ring, a cracking snare, all on hot tape.</p>
-            <span class="preset-kit">Tchimera Drum Kit</span>
-          </li>
-          <li class="preset-card" data-group="Metal" style="--tc:var(--g-kick)">
-            <span class="preset-style">Metal</span>
-            <h3>Black Anvil</h3>
-            <p>Tight double-kick metal: short kicks with all attack and no boom, a bright snare, cymbals kept out of the way.</p>
-            <span class="preset-kit">MuldjordKit</span>
-          </li>
-          <li class="preset-card" data-group="Metal" style="--tc:var(--g-kick)">
-            <span class="preset-style">Metal</span>
-            <h3>Forge Hammer</h3>
-            <p>Modern metal: a clicky, short kick that cuts through guitars, a tight cracking snare, gated toms and the far rooms pulled out.</p>
-            <span class="preset-kit">Naked Drums</span>
-          </li>
-          <li class="preset-card" data-group="Djent" style="--tc:var(--g-kick)">
-            <span class="preset-style">Djent</span>
-            <h3>Big Chug</h3>
-            <p>Djent at its heaviest: a longer, booming kick, a thick snare, low toms that ring out and extra low-mid weight.</p>
-            <span class="preset-kit">CrocellKit</span>
-          </li>
-          <li class="preset-card" data-group="Djent" style="--tc:var(--g-kick)">
-            <span class="preset-style">Djent</span>
-            <h3>Cotton Mouth</h3>
-            <p>Bone-dry djent: Low Chug's deep kick with the snare and toms cut short, no room mic and the mids scooped hard.</p>
-            <span class="preset-kit">CrocellKit</span>
-          </li>
-          <li class="preset-card" data-group="Djent" style="--tc:var(--g-kick)">
-            <span class="preset-style">Djent</span>
-            <h3>Low Chug</h3>
-            <p>Djent: a deep, round kick under low-tuned guitars with the beater clicking through, a fat snare, low toms that boom, the mids scooped and everything squashed hard.</p>
-            <span class="preset-kit">CrocellKit</span>
-          </li>
-          <li class="preset-card" data-group="Djent" style="--tc:var(--g-kick)">
-            <span class="preset-style">Djent</span>
-            <h3>Punching Up</h3>
-            <p>Djent with a lighter hand: the kick's punch sits higher and clicks through, with less sub, a louder snare and gentler squash.</p>
-            <span class="preset-kit">CrocellKit</span>
-          </li>
-          <li class="preset-card" data-group="Modern" style="--tc:var(--g-snare)">
-            <span class="preset-style">Modern</span>
-            <h3>Bloody &amp; Bruised</h3>
-            <p>Modern metal, dry and squashed: a kick tuned down with the beater clicking through, a cracking snare, the low mids scooped and parallel crush on the mix.</p>
-            <span class="preset-kit">MuldjordKit</span>
-          </li>
-          <li class="preset-card" data-group="Modern" style="--tc:var(--g-snare)">
-            <span class="preset-style">Modern</span>
-            <h3>Bone Dry</h3>
-            <p>Close mics only and no reverb: a short, tight kick, a snare cut off right after the crack, short toms and the honk taken out of the mids.</p>
-            <span class="preset-kit">Basalt Kits</span>
-          </li>
-          <li class="preset-card" data-group="Modern" style="--tc:var(--g-snare)">
-            <span class="preset-style">Modern</span>
-            <h3>Fat Daddy</h3>
-            <p>A snare tuned down to a fat, low thud that sits level with the kick, its crack rounded off and the mids scooped deep, over a round kick and short toms.</p>
-            <span class="preset-kit">CrocellKit</span>
-          </li>
-          <li class="preset-card" data-group="Modern" style="--tc:var(--g-snare)">
-            <span class="preset-style">Modern</span>
-            <h3>Low Drag</h3>
-            <p>Modern rock, darker: a deep kick with real sub under it, a snare that's all body and less crack, the boom kept short and the top rolled off a touch.</p>
-            <span class="preset-kit">CrocellKit</span>
-          </li>
-          <li class="preset-card" data-group="Modern" style="--tc:var(--g-snare)">
-            <span class="preset-style">Modern</span>
-            <h3>Massive Attack</h3>
-            <p>Huge and roomy: the room mics compressed hard, a hall around the kick, a long plate on the snare and the boxiness taken out of the rooms.</p>
-            <span class="preset-kit">Naked Drums</span>
-          </li>
-          <li class="preset-card" data-group="Modern" style="--tc:var(--g-snare)">
-            <span class="preset-style">Modern</span>
-            <h3>Middle Child</h3>
-            <p>Modern rock: a punchy kick with its weight around 80 Hz, a ringing snare with a short plate, a small studio room and a bright top.</p>
-            <span class="preset-kit">Tchimera Drum Kit</span>
-          </li>
-          <li class="preset-card" data-group="Studio" style="--tc:var(--g-snare)">
-            <span class="preset-style">Studio</span>
-            <h3>Glass Booth</h3>
-            <p>Clean modern studio: every drum clear and even, a small treated room, a touch of plate on the snare.</p>
-            <span class="preset-kit">MuldjordKit</span>
-          </li>
-          <li class="preset-card" data-group="Studio" style="--tc:var(--g-snare)">
-            <span class="preset-style">Studio</span>
-            <h3>Session Gold</h3>
-            <p>A polished, record-ready kit: a round kick, a snare with snap and body in a plate, controlled rooms and a gentle glue.</p>
-            <span class="preset-kit">DRSKit</span>
-          </li>
-          <li class="preset-card" data-group="Pop" style="--tc:var(--g-toms)">
-            <span class="preset-style">Pop</span>
-            <h3>Radio Shine</h3>
-            <p>Pop-rock ready for the radio: a scooped, punchy kick, a bright snare in a short plate and a polished, glued bus.</p>
-            <span class="preset-kit">SM Drums</span>
-          </li>
-          <li class="preset-card" data-group="Pop" style="--tc:var(--g-toms)">
-            <span class="preset-style">Pop</span>
-            <h3>Sugar Rush</h3>
-            <p>Bright, tight pop: a deep kick with a click, a tuned-up snare in a big plate with a dotted-eighth echo, sparkly hats.</p>
-            <span class="preset-kit">Basalt Kits</span>
-          </li>
-          <li class="preset-card" data-group="Funk" style="--tc:var(--g-cymbals)">
-            <span class="preset-style">Funk</span>
-            <h3>Motor City</h3>
-            <p>Sixties soul: a short, damped kick, a tight snare tuned up with every ghost note heard, crisp hats and a small studio room, saturated on tape.</p>
-            <span class="preset-kit">Tchimera Drum Kit</span>
-          </li>
-          <li class="preset-card" data-group="Funk" style="--tc:var(--g-cymbals)">
-            <span class="preset-style">Funk</span>
-            <h3>Velvet Pocket</h3>
-            <p>Dry and in the pocket: a short, dead kick, a cracking tuned-up snare, crisp hats and a small room, on tape.</p>
-            <span class="preset-kit">Basalt Kits</span>
-          </li>
-          <li class="preset-card" data-group="Jazz" style="--tc:var(--fx-room)">
-            <span class="preset-style">Jazz</span>
-            <h3>Late Set</h3>
-            <p>Sticks on a bop kit at the end of the night: small tuned-up drums, the ride up front and the vintage room mic warming it all.</p>
-            <span class="preset-kit">Virtuosity Drums</span>
-          </li>
-          <li class="preset-card" data-group="Jazz" style="--tc:var(--fx-room)">
-            <span class="preset-style">Jazz</span>
-            <h3>Smoke &amp; Brushes</h3>
-            <p>Brushes in a small club: a high, open kick, wide dynamics, a warm room and nothing squashed.</p>
-            <span class="preset-kit">DRSKit</span>
-          </li>
-          <li class="preset-card" data-group="Vintage" style="--tc:var(--g-cymbals)">
-            <span class="preset-style">Vintage</span>
-            <h3>Shag Carpet</h3>
-            <p>The seventies, towels on every drum: dead, thuddy toms tuned low, a fat dark snare, no room at all, through a warm tape machine.</p>
-            <span class="preset-kit">DRSKit</span>
-          </li>
-          <li class="preset-card" data-group="80s" style="--tc:var(--g-toms)">
-            <span class="preset-style">80s</span>
-            <h3>Neon Gate</h3>
-            <p>The eighties power ballad: a huge, short hall on the snare and toms, toms that drop in pitch, tight dry cymbals.</p>
-            <span class="preset-kit">CrocellKit</span>
-          </li>
-          <li class="preset-card" data-group="Lo-Fi" style="--tc:var(--fx-delay)">
-            <span class="preset-style">Lo-Fi</span>
-            <h3>Dusty Crates</h3>
-            <p>A beat sampled off an old record: dull, short and a little detuned, saturated tape and a crushed bus.</p>
-            <span class="preset-kit">Salamander Drumkit</span>
-          </li>
-          <li class="preset-card" data-group="Acoustic" style="--tc:var(--g-hats)">
-            <span class="preset-style">Acoustic</span>
-            <h3>Campfire Circle</h3>
-            <p>Unplugged percussion: a cajon with a round low end, congas and shakers in a small warm room.</p>
-            <span class="preset-kit">Basalt Kits</span>
-          </li>
-          <li class="preset-card" data-group="Acoustic" style="--tc:var(--g-hats)">
-            <span class="preset-style">Acoustic</span>
-            <h3>Porch Light</h3>
-            <p>Rods for a quiet song: soft and warm, in a natural room, with the dynamics left alone.</p>
-            <span class="preset-kit">Basalt Kits</span>
-          </li>
-          <li class="preset-card" data-group="Indie" style="--tc:var(--fx-delay)">
-            <span class="preset-style">Indie</span>
-            <h3>Thrift Store</h3>
-            <p>A bedroom-indie kit off a four-track: slightly dull and driven, in a small reflective room.</p>
-            <span class="preset-kit">The Open Source Drum Kit</span>
-          </li>
-          <li class="preset-card" data-group="Blues" style="--tc:var(--fx-room)">
-            <span class="preset-style">Blues</span>
-            <h3>Juke Joint</h3>
-            <p>A blues band in a small bar: warm and a little dark, the ride up front, the crashes pulled back and a natural room glued together gently.</p>
-            <span class="preset-kit">Tchimera Drum Kit</span>
-          </li>
-          <li class="preset-card" data-group="Americana" style="--tc:var(--g-hats)">
-            <span class="preset-style">Americana</span>
-            <h3>Dirt Road</h3>
-            <p>Country and Americana, close and dry: a round kick, short toms, a snare with a natural plate on it and the cymbals kept polite.</p>
-            <span class="preset-kit">Tchimera Drum Kit</span>
-          </li>
-      </ul>
+      <div class="preset-index reveal" id="preset-index">
+        <div class="preset-group" data-group="Rock" style="--tc:var(--g-kick)">
+          <h3 class="preset-group-name">Rock <span class="mono">3</span></h3>
+          <ul>
+            <li>
+              <h4>Arena Thunder</h4>
+              <span class="preset-kit">CrocellKit</span>
+              <p>Stadium rock: a punchy kick, a fat snare in a plate, long low toms and crushed room mics, glued and taped.</p>
+            </li>
+            <li>
+              <h4>Garage Riot</h4>
+              <span class="preset-kit">Big Rusty Drums</span>
+              <p>Raw and trashy: everything a little driven, loud overheads, a snare that cracks, a concrete garage around it and a smashed bus underneath.</p>
+            </li>
+            <li>
+              <h4>Stone Hall</h4>
+              <span class="preset-kit">Tchimera Drum Kit</span>
+              <p>Seventies hard rock in a big hall: the open kick tuned down and tightened, maple toms tuned down and left to ring, a cracking snare, all on hot tape.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Metal" style="--tc:var(--g-kick)">
+          <h3 class="preset-group-name">Metal <span class="mono">2</span></h3>
+          <ul>
+            <li>
+              <h4>Black Anvil</h4>
+              <span class="preset-kit">MuldjordKit</span>
+              <p>Tight double-kick metal: short kicks with all attack and no boom, a bright snare, cymbals kept out of the way.</p>
+            </li>
+            <li>
+              <h4>Forge Hammer</h4>
+              <span class="preset-kit">Naked Drums</span>
+              <p>Modern metal: a clicky, short kick that cuts through guitars, a tight cracking snare, gated toms and the far rooms pulled out.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Djent" style="--tc:var(--g-kick)">
+          <h3 class="preset-group-name">Djent <span class="mono">4</span></h3>
+          <ul>
+            <li>
+              <h4>Big Chug</h4>
+              <span class="preset-kit">CrocellKit</span>
+              <p>Djent at its heaviest: a longer, booming kick, a thick snare, low toms that ring out and extra low-mid weight.</p>
+            </li>
+            <li>
+              <h4>Cotton Mouth</h4>
+              <span class="preset-kit">CrocellKit</span>
+              <p>Bone-dry djent: Low Chug's deep kick with the snare and toms cut short, no room mic and the mids scooped hard.</p>
+            </li>
+            <li>
+              <h4>Low Chug</h4>
+              <span class="preset-kit">CrocellKit</span>
+              <p>Djent: a deep, round kick under low-tuned guitars with the beater clicking through, a fat snare, low toms that boom, the mids scooped and everything squashed hard.</p>
+            </li>
+            <li>
+              <h4>Punching Up</h4>
+              <span class="preset-kit">CrocellKit</span>
+              <p>Djent with a lighter hand: the kick's punch sits higher and clicks through, with less sub, a louder snare and gentler squash.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Modern" style="--tc:var(--g-snare)">
+          <h3 class="preset-group-name">Modern <span class="mono">6</span></h3>
+          <ul>
+            <li>
+              <h4>Bloody &amp; Bruised</h4>
+              <span class="preset-kit">MuldjordKit</span>
+              <p>Modern metal, dry and squashed: a kick tuned down with the beater clicking through, a cracking snare, the low mids scooped and parallel crush on the mix.</p>
+            </li>
+            <li>
+              <h4>Bone Dry</h4>
+              <span class="preset-kit">Basalt Kits</span>
+              <p>Close mics only and no reverb: a short, tight kick, a snare cut off right after the crack, short toms and the honk taken out of the mids.</p>
+            </li>
+            <li>
+              <h4>Fat Daddy</h4>
+              <span class="preset-kit">CrocellKit</span>
+              <p>A snare tuned down to a fat, low thud that sits level with the kick, its crack rounded off and the mids scooped deep, over a round kick and short toms.</p>
+            </li>
+            <li>
+              <h4>Low Drag</h4>
+              <span class="preset-kit">CrocellKit</span>
+              <p>Modern rock, darker: a deep kick with real sub under it, a snare that's all body and less crack, the boom kept short and the top rolled off a touch.</p>
+            </li>
+            <li>
+              <h4>Massive Attack</h4>
+              <span class="preset-kit">Naked Drums</span>
+              <p>Huge and roomy: the room mics compressed hard, a hall around the kick, a long plate on the snare and the boxiness taken out of the rooms.</p>
+            </li>
+            <li>
+              <h4>Middle Child</h4>
+              <span class="preset-kit">Tchimera Drum Kit</span>
+              <p>Modern rock: a punchy kick with its weight around 80 Hz, a ringing snare with a short plate, a small studio room and a bright top.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Studio" style="--tc:var(--g-snare)">
+          <h3 class="preset-group-name">Studio <span class="mono">2</span></h3>
+          <ul>
+            <li>
+              <h4>Glass Booth</h4>
+              <span class="preset-kit">MuldjordKit</span>
+              <p>Clean modern studio: every drum clear and even, a small treated room, a touch of plate on the snare.</p>
+            </li>
+            <li>
+              <h4>Session Gold</h4>
+              <span class="preset-kit">DRSKit</span>
+              <p>A polished, record-ready kit: a round kick, a snare with snap and body in a plate, controlled rooms and a gentle glue.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Pop" style="--tc:var(--g-toms)">
+          <h3 class="preset-group-name">Pop <span class="mono">2</span></h3>
+          <ul>
+            <li>
+              <h4>Radio Shine</h4>
+              <span class="preset-kit">SM Drums</span>
+              <p>Pop-rock ready for the radio: a scooped, punchy kick, a bright snare in a short plate and a polished, glued bus.</p>
+            </li>
+            <li>
+              <h4>Sugar Rush</h4>
+              <span class="preset-kit">Basalt Kits</span>
+              <p>Bright, tight pop: a deep kick with a click, a tuned-up snare in a big plate with a dotted-eighth echo, sparkly hats.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Funk" style="--tc:var(--g-cymbals)">
+          <h3 class="preset-group-name">Funk <span class="mono">2</span></h3>
+          <ul>
+            <li>
+              <h4>Motor City</h4>
+              <span class="preset-kit">Tchimera Drum Kit</span>
+              <p>Sixties soul: a short, damped kick, a tight snare tuned up with every ghost note heard, crisp hats and a small studio room, saturated on tape.</p>
+            </li>
+            <li>
+              <h4>Velvet Pocket</h4>
+              <span class="preset-kit">Basalt Kits</span>
+              <p>Dry and in the pocket: a short, dead kick, a cracking tuned-up snare, crisp hats and a small room, on tape.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Jazz" style="--tc:var(--fx-room)">
+          <h3 class="preset-group-name">Jazz <span class="mono">2</span></h3>
+          <ul>
+            <li>
+              <h4>Late Set</h4>
+              <span class="preset-kit">Virtuosity Drums</span>
+              <p>Sticks on a bop kit at the end of the night: small tuned-up drums, the ride up front and the vintage room mic warming it all.</p>
+            </li>
+            <li>
+              <h4>Smoke &amp; Brushes</h4>
+              <span class="preset-kit">DRSKit</span>
+              <p>Brushes in a small club: a high, open kick, wide dynamics, a warm room and nothing squashed.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Vintage" style="--tc:var(--g-cymbals)">
+          <h3 class="preset-group-name">Vintage <span class="mono">1</span></h3>
+          <ul>
+            <li>
+              <h4>Shag Carpet</h4>
+              <span class="preset-kit">DRSKit</span>
+              <p>The seventies, towels on every drum: dead, thuddy toms tuned low, a fat dark snare, no room at all, through a warm tape machine.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="80s" style="--tc:var(--g-toms)">
+          <h3 class="preset-group-name">80s <span class="mono">1</span></h3>
+          <ul>
+            <li>
+              <h4>Neon Gate</h4>
+              <span class="preset-kit">CrocellKit</span>
+              <p>The eighties power ballad: a huge, short hall on the snare and toms, toms that drop in pitch, tight dry cymbals.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Lo-Fi" style="--tc:var(--fx-delay)">
+          <h3 class="preset-group-name">Lo-Fi <span class="mono">1</span></h3>
+          <ul>
+            <li>
+              <h4>Dusty Crates</h4>
+              <span class="preset-kit">Salamander Drumkit</span>
+              <p>A beat sampled off an old record: dull, short and a little detuned, saturated tape and a crushed bus.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Acoustic" style="--tc:var(--g-hats)">
+          <h3 class="preset-group-name">Acoustic <span class="mono">2</span></h3>
+          <ul>
+            <li>
+              <h4>Campfire Circle</h4>
+              <span class="preset-kit">Basalt Kits</span>
+              <p>Unplugged percussion: a cajon with a round low end, congas and shakers in a small warm room.</p>
+            </li>
+            <li>
+              <h4>Porch Light</h4>
+              <span class="preset-kit">Basalt Kits</span>
+              <p>Rods for a quiet song: soft and warm, in a natural room, with the dynamics left alone.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Indie" style="--tc:var(--fx-delay)">
+          <h3 class="preset-group-name">Indie <span class="mono">1</span></h3>
+          <ul>
+            <li>
+              <h4>Thrift Store</h4>
+              <span class="preset-kit">The Open Source Drum Kit</span>
+              <p>A bedroom-indie kit off a four-track: slightly dull and driven, in a small reflective room.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Blues" style="--tc:var(--fx-room)">
+          <h3 class="preset-group-name">Blues <span class="mono">1</span></h3>
+          <ul>
+            <li>
+              <h4>Juke Joint</h4>
+              <span class="preset-kit">Tchimera Drum Kit</span>
+              <p>A blues band in a small bar: warm and a little dark, the ride up front, the crashes pulled back and a natural room glued together gently.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="preset-group" data-group="Americana" style="--tc:var(--g-hats)">
+          <h3 class="preset-group-name">Americana <span class="mono">1</span></h3>
+          <ul>
+            <li>
+              <h4>Dirt Road</h4>
+              <span class="preset-kit">Tchimera Drum Kit</span>
+              <p>Country and Americana, close and dry: a round kick, short toms, a snare with a natural plate on it and the cymbals kept polite.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
       <div class="preset-how reveal">
         <div class="preset-how-item">
           <h3>Step through them</h3>
@@ -446,7 +490,7 @@
         </div>
         <div class="preset-how-item">
           <h3>Kit not installed?</h3>
-          <p>A preset whose kit you haven't downloaded yet is greyed out in the menu, with the kit it needs and a link to its download.</p>
+          <p>A preset whose kit you haven't downloaded yet is grayed out in the menu, with the kit it needs and a link to its download.</p>
         </div>
       </div>
     </section>
@@ -552,7 +596,7 @@
             <span class="eyebrow"><span class="num">08</span>Browse</span>
             <h3>Find and download kits</h3>
             <p>The kit browser shows every kit and kit preset, searchable by name, style or tag, with each one's credits.</p>
-            <p>Libraries you haven't downloaded yet are there too, greyed out, with a Download button.</p>
+            <p>Libraries you haven't downloaded yet are there too, grayed out, with a Download button.</p>
           </div>
         </div>
       </div>
@@ -569,19 +613,19 @@
         <div class="kit-row head" role="row">
           <span role="columnheader">Library · its presets' styles</span>
           <span class="kit-size" role="columnheader">Download</span>
-          <span role="columnheader">Licence</span>
+          <span role="columnheader">License</span>
         </div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">DRSKit 2.1<small>DrumGizmo</small><span class="kit-styles"><span>Studio</span><span>Jazz</span><span>Vintage</span></span></span><span class="kit-size" role="cell">2.8 GB</span><span class="kit-licence" role="cell"><span class="chip">CC BY 4.0</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">MuldjordKit 3<small>DrumGizmo</small><span class="kit-styles"><span>Metal</span><span>Studio</span></span></span><span class="kit-size" role="cell">2.5 GB</span><span class="kit-licence" role="cell"><span class="chip">CC BY 4.0</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">CrocellKit 1.1<small>DrumGizmo · metal and rock</small><span class="kit-styles"><span>Rock</span><span>80s</span></span></span><span class="kit-size" role="cell">5.6 GB</span><span class="kit-licence" role="cell"><span class="chip">CC BY 4.0</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">Naked Drums<small>Wilkinson Audio · metal and hard rock</small><span class="kit-styles"><span>Metal</span></span></span><span class="kit-size" role="cell">2.5 GB</span><span class="kit-licence" role="cell"><span class="chip">CC BY 4.0</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">Virtuosity Drums 0.925<span class="kit-styles"><span>Jazz</span></span></span><span class="kit-size" role="cell">1.2 GB</span><span class="kit-licence" role="cell"><span class="chip">CC0</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">Big Rusty Drums 1.100<small>Karoryfer</small><span class="kit-styles"><span>Rock</span></span></span><span class="kit-size" role="cell">620 MB</span><span class="kit-licence" role="cell"><span class="chip">CC0</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">SM Drums 1.2<span class="kit-styles"><span>Pop</span></span></span><span class="kit-size" role="cell">2.4 GB</span><span class="kit-licence" role="cell">Free to use in your productions</span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">The Open Source Drum Kit<small>Real Music Media · with a gong</small><span class="kit-styles"><span>Indie</span></span></span><span class="kit-size" role="cell">530 MB</span><span class="kit-licence" role="cell"><span class="chip">Public domain</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">AVL Drumkits<small>as the Basalt Kits</small><span class="kit-styles"><span>Pop</span><span>Funk</span><span>Acoustic</span></span></span><span class="kit-size" role="cell">90 MB</span><span class="kit-licence" role="cell"><span class="chip">CC BY-SA 3.0</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">Salamander Drumkit<span class="kit-styles"><span>Lo-Fi</span></span></span><span class="kit-size" role="cell">360 MB</span><span class="kit-licence" role="cell"><span class="chip">CC BY-SA 3.0</span></span></div>
-        <div class="kit-row" role="row"><span class="kit-name" role="cell">Tchimera Drum Kit<small>Tchackpoum's Ludwig Black Cortex recordings, made for e-kits</small><span class="kit-styles"><span>Rock</span><span>Funk</span><span>Blues</span><span>Americana</span></span></span><span class="kit-size" role="cell">800 MB</span><span class="kit-licence" role="cell"><span class="chip">CC BY-SA 4.0</span> music made with it: CC0</span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">DRSKit 2.1<small>DrumGizmo</small><span class="kit-styles"><span>Studio</span><span>Jazz</span><span>Vintage</span></span></span><span class="kit-size" role="cell">2.8 GB</span><span class="kit-license" role="cell"><span class="chip">CC BY 4.0</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">MuldjordKit 3<small>DrumGizmo</small><span class="kit-styles"><span>Metal</span><span>Studio</span></span></span><span class="kit-size" role="cell">2.5 GB</span><span class="kit-license" role="cell"><span class="chip">CC BY 4.0</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">CrocellKit 1.1<small>DrumGizmo · metal and rock</small><span class="kit-styles"><span>Rock</span><span>80s</span></span></span><span class="kit-size" role="cell">5.6 GB</span><span class="kit-license" role="cell"><span class="chip">CC BY 4.0</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">Naked Drums<small>Wilkinson Audio · metal and hard rock</small><span class="kit-styles"><span>Metal</span></span></span><span class="kit-size" role="cell">2.5 GB</span><span class="kit-license" role="cell"><span class="chip">CC BY 4.0</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">Virtuosity Drums 0.925<span class="kit-styles"><span>Jazz</span></span></span><span class="kit-size" role="cell">1.2 GB</span><span class="kit-license" role="cell"><span class="chip">CC0</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">Big Rusty Drums 1.100<small>Karoryfer</small><span class="kit-styles"><span>Rock</span></span></span><span class="kit-size" role="cell">620 MB</span><span class="kit-license" role="cell"><span class="chip">CC0</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">SM Drums 1.2<span class="kit-styles"><span>Pop</span></span></span><span class="kit-size" role="cell">2.4 GB</span><span class="kit-license" role="cell">Free to use in your productions</span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">The Open Source Drum Kit<small>Real Music Media · with a gong</small><span class="kit-styles"><span>Indie</span></span></span><span class="kit-size" role="cell">530 MB</span><span class="kit-license" role="cell"><span class="chip">Public domain</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">AVL Drumkits<small>as the Basalt Kits</small><span class="kit-styles"><span>Pop</span><span>Funk</span><span>Acoustic</span></span></span><span class="kit-size" role="cell">90 MB</span><span class="kit-license" role="cell"><span class="chip">CC BY-SA 3.0</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">Salamander Drumkit<span class="kit-styles"><span>Lo-Fi</span></span></span><span class="kit-size" role="cell">360 MB</span><span class="kit-license" role="cell"><span class="chip">CC BY-SA 3.0</span></span></div>
+        <div class="kit-row" role="row"><span class="kit-name" role="cell">Tchimera Drum Kit<small>Tchackpoum's Ludwig Black Cortex recordings, made for e-kits</small><span class="kit-styles"><span>Rock</span><span>Funk</span><span>Blues</span><span>Americana</span></span></span><span class="kit-size" role="cell">800 MB</span><span class="kit-license" role="cell"><span class="chip">CC BY-SA 4.0</span> music made with it: CC0</span></div>
       </div>
 
       <div class="kits-notes">
@@ -637,14 +681,14 @@
       <div class="section-head reveal">
         <span class="eyebrow">Download</span>
         <h2>Get Lithium Drums</h2>
-        <p>Free for Linux, Windows and macOS. Each installer lets you pick the standalone app and the plugin formats you want. Portable zips for Windows and Apple Silicon Macs are on the <a href="https://github.com/thecalamityjoe87/LithiumDrums/releases/tag/v0.9.7" target="_blank" rel="noopener">release page</a>.</p>
+        <p>Free for Linux, Windows and macOS. Each installer lets you pick the standalone app and the plugin formats you want. Portable zips for Windows and Apple Silicon Macs are on the <a href="https://github.com/thecalamityjoe87/LithiumDrums/releases/tag/v0.9.8" target="_blank" rel="noopener">release page</a>.</p>
       </div>
       <div class="formats reveal" aria-label="Formats">
         <span>Standalone</span><span>VST3</span><span>CLAP</span><span>AU · macOS</span>
       </div>
       <div class="download-grid">
         <div class="download-item reveal" data-os="linux">
-          <a href="https://github.com/thecalamityjoe87/LithiumDrums/releases/download/v0.9.7/LithiumDrums-0.9.7-linux-x86_64.tar.gz" aria-label="Download for Linux">
+          <a href="https://github.com/thecalamityjoe87/LithiumDrums/releases/download/v0.9.8/LithiumDrums-0.9.8-linux-x86_64.tar.gz" aria-label="Download for Linux">
             <div class="download-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></div>
             <div class="download-label">Linux</div>
             <div class="download-file">.tar.gz · x86_64</div>
@@ -653,7 +697,7 @@
           </a>
         </div>
         <div class="download-item reveal" data-os="windows">
-          <a href="https://github.com/thecalamityjoe87/LithiumDrums/releases/download/v0.9.7/LithiumDrums-0.9.7-windows-setup.exe" aria-label="Download for Windows">
+          <a href="https://github.com/thecalamityjoe87/LithiumDrums/releases/download/v0.9.8/LithiumDrums-0.9.8-windows-setup.exe" aria-label="Download for Windows">
             <div class="download-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></div>
             <div class="download-label">Windows</div>
             <div class="download-file">-windows-setup.exe</div>
@@ -662,7 +706,7 @@
           </a>
         </div>
         <div class="download-item reveal" data-os="mac">
-          <a href="https://github.com/thecalamityjoe87/LithiumDrums/releases/download/v0.9.7/LithiumDrums-0.9.7-macos.pkg" aria-label="Download for macOS">
+          <a href="https://github.com/thecalamityjoe87/LithiumDrums/releases/download/v0.9.8/LithiumDrums-0.9.8-macos.pkg" aria-label="Download for macOS">
             <div class="download-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/></svg></div>
             <div class="download-label">macOS</div>
             <div class="download-file">-macos.pkg</div>
@@ -716,7 +760,7 @@
         <li><a href="https://fonts.google.com/specimen/Barlow" target="_blank" rel="noopener">Barlow</a></li>
         <li><a href="https://www.ibm.com/plex/" target="_blank" rel="noopener">IBM Plex Mono</a></li>
       </ul>
-      <p class="credits-note reveal">The kits are their authors', under the licences listed above. The full notices ship with every package as <span class="mono">THIRD-PARTY-NOTICES.txt</span>; the licence is in <a href="https://github.com/thecalamityjoe87/LithiumDrums/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a>.</p>
+      <p class="credits-note reveal">The kits are their authors', under the licenses listed above. The full notices ship with every package as <span class="mono">THIRD-PARTY-NOTICES.txt</span>; the license is in <a href="https://github.com/thecalamityjoe87/LithiumDrums/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a>.</p>
     </section>
 
     <section id="contact" class="contact">
