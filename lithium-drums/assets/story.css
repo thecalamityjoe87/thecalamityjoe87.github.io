@@ -1,0 +1,238 @@
+/* The page as one story: the hit travels down a cable from the kit to your song.
+   Loaded after styles.css. */
+
+.va section + section{border-top:0}
+.va .nav-tabs a{display:inline-flex;align-items:baseline;gap:6px}
+.va .nav-tabs a .mono{font-size:0.74rem;letter-spacing:0;color:var(--muted);opacity:.8}
+
+/* ---------- Hero: words on the left, the video beside them ---------- */
+.a-hero{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center;
+  padding:64px 0 72px;text-align:left;
+}
+.a-hero .badge{margin-bottom:22px}
+.a-hero h1{font-size:3.5rem;line-height:.95;margin:0 0 22px;text-transform:uppercase;letter-spacing:0.01em}
+.a-hero h1 > *{display:block;white-space:nowrap}
+.a-hero h1 em{font-style:normal;color:var(--accent)}
+.a-hero .lead{margin:0 0 26px;max-width:52ch;font-size:1.12rem}
+.a-hero .readout{margin:0 0 26px}
+.a-hero .readout-cell{padding:2px 16px}
+.quick-dl{margin:0;color:var(--soft);font-size:1.02rem;line-height:1.6}
+.quick-dl a{color:var(--accent);font-weight:600;text-decoration:none}
+.quick-dl a:hover{text-decoration:underline}
+.formats-line{display:block;margin-bottom:4px;font-family:var(--condensed);font-weight:600;font-size:0.8rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--text)}
+.a-hero .platforms{margin-top:10px}
+.a-hero .platforms a{color:var(--soft)}
+.a-hero-video{margin:0}
+.a-hero-video .video{max-width:none}
+.a-hero-video figcaption{margin-top:14px;color:var(--muted);font-size:0.95rem;line-height:1.55}
+.a-hero-video figcaption strong{color:var(--text);font-weight:600}
+.a-hero-video figcaption a{color:var(--accent);text-decoration:none;font-weight:600}
+
+.story-intro{max-width:760px;padding:36px 0 8px 92px;border-top:1px solid var(--border)}
+.story-intro h2{font-size:2.6rem;line-height:1.02;margin:0 0 12px}
+.story-intro p{margin:0;color:var(--muted);font-size:1.1rem;line-height:1.6}
+
+/* ---------- The story, down one cable ---------- */
+.story{position:relative;padding-left:92px;--p:1}
+.spine{position:absolute;left:30px;top:0;bottom:120px;width:2px;border-radius:2px;background:var(--border-strong)}
+.spine-fill{
+  position:absolute;inset:0;border-radius:2px;transform-origin:top;transform:scaleY(var(--p));
+  background:linear-gradient(180deg,var(--g-snare),var(--g-cymbals) 24%,var(--g-hats) 42%,var(--g-kick) 62%,var(--fx-room) 80%,var(--accent));
+}
+.spine-hit{
+  position:absolute;left:50%;top:calc(var(--p) * 100%);width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:999px;
+  background:#fff;box-shadow:0 0 0 4px rgba(60,196,214,0.3),0 0 20px 4px rgba(60,196,214,0.55);
+}
+
+.chapter{position:relative;padding:76px 0 24px;scroll-margin-top:72px}
+.ch-node{
+  position:absolute;left:-75px;top:80px;width:28px;height:28px;border-radius:999px;
+  background:color-mix(in srgb, var(--tc) 30%, var(--bg));border:2px solid var(--tc);
+  box-shadow:0 0 18px color-mix(in srgb, var(--tc) 60%, transparent);
+  transition:background .3s ease,border-color .3s ease,box-shadow .3s ease;
+}
+.ch-head{max-width:760px;margin-bottom:44px}
+.ch-num{
+  display:inline-flex;align-items:baseline;gap:12px;margin-bottom:12px;
+  font-family:var(--condensed);font-weight:600;font-size:1rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--tc);
+  transition:color .3s ease;
+}
+.ch-num .mono{font-size:0.9rem;letter-spacing:0;color:var(--muted)}
+.ch-head h2{font-size:3rem;line-height:1.02;margin:0 0 14px}
+.ch-head p{margin:0;color:var(--muted);font-size:1.1rem;line-height:1.62}
+.ch-head p a,.sub-head p a{color:var(--accent);text-decoration:none;font-weight:600}
+
+/* a screenshot and what it does, side by side */
+.beat{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:44px;align-items:center;margin:0 0 64px}
+.beat.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}
+.beat.flip .beat-shot{order:2}
+.beat-shot,.wide-shot{margin:0}
+.beat-shot img,.wide-shot img{display:block;width:100%;height:auto}
+.wide-shot{margin:0 0 40px}
+.beat-kicker{
+  display:block;margin-bottom:8px;
+  font-family:var(--condensed);font-weight:600;font-size:0.85rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--tc);
+}
+.beat-text h3,.station h3,.outro h3{font-size:1.9rem;line-height:1.05;margin:0 0 12px}
+.beat-text p,.station p,.outro p{margin:0 0 12px;color:var(--muted);font-size:1.03rem;line-height:1.62}
+.beat-text > ul{margin:10px 0 0;padding:0;list-style:none;color:var(--soft);font-size:0.98rem}
+.beat-text > ul li{padding:5px 0 5px 20px;position:relative;line-height:1.5}
+.beat-text > ul li::before{content:"";position:absolute;left:2px;top:12px;width:7px;height:7px;border-radius:999px;background:var(--tc)}
+.beat-text .module,.station .module{max-width:420px}
+
+.stations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin:0 0 56px}
+.station h3{font-size:1.5rem}
+.outro{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:44px;align-items:center;
+  margin:0 0 40px;padding-top:28px;border-top:1px dashed var(--border-strong);
+}
+
+.sub-head{max-width:760px;margin:16px 0 28px}
+.sub-head h3{font-size:2rem;line-height:1.05;margin:0 0 10px}
+.sub-head p{margin:0;color:var(--muted);font-size:1.03rem;line-height:1.62}
+
+/* the shared blocks, set flush left in the story's column */
+.story .preset-filter{justify-content:flex-start;max-width:none;margin-left:0}
+.story .preset-index{margin-left:0}
+.story .preset-index.filtered{margin-left:0}
+.story .preset-how,.story .kits,.story .kits-notes{max-width:none;margin-left:0;margin-right:0}
+.story .kits-notes{margin-bottom:64px}
+.story .groove-panel{max-width:none;margin:0 0 56px}
+.story .credits-note{text-align:left;margin:0 0 40px;max-width:760px}
+.story .formats{justify-content:flex-start}
+.story .note{text-align:left;margin-left:0}
+.story .preset-how{margin-bottom:36px}
+
+/* armed by the script: chapters wait, unlit, until the hit reaches them */
+.story.armed .chapter:not(.lit) .ch-node{background:var(--bg);border-color:var(--border-strong);box-shadow:none}
+.story.armed .chapter:not(.lit) .ch-num{color:var(--muted)}
+
+/* ---------- Credits and contact: a quiet coda ---------- */
+.coda{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:56px;padding:64px 0;border-top:1px solid var(--border)}
+.coda h2{font-size:2.4rem;line-height:1.05;margin:0 0 12px}
+.coda p{color:var(--muted);line-height:1.62;margin:0 0 10px}
+.coda a{color:var(--accent);text-decoration:none;font-weight:600}
+.coda .credits{justify-content:flex-start;margin:0}
+.coda .credits a{color:var(--soft);font-weight:500}
+.coda .credits-note{text-align:left;margin:22px 0 0}
+#contact.coda{padding-bottom:84px}
+
+@media (max-width:1000px){
+  .a-hero h1{font-size:3rem}
+}
+@media (max-width:900px){
+  .a-hero{grid-template-columns:1fr;gap:36px;padding:40px 0 56px}
+  .a-hero h1{font-size:3.6rem}
+  .beat,.beat.flip,.outro,.coda{grid-template-columns:1fr;gap:24px}
+  .beat.flip .beat-shot{order:0}
+  .stations{grid-template-columns:1fr}
+  .story{padding-left:44px}
+  .story-intro{padding-left:44px}
+  .spine{left:12px}
+  .ch-node{left:-44px;width:22px;height:22px;top:82px}
+  .ch-head h2{font-size:2.3rem}
+}
+@media (max-width:640px){
+  .a-hero h1{font-size:min(2.6rem, calc((100vw - 32px) / 9.3))}
+  .a-hero .readout-cell{padding:2px 9px}
+  .story{padding-left:30px}
+  .story-intro{padding-left:0}
+  .spine{left:4px}
+  .ch-node{left:-36px;width:20px;height:20px}
+  .ch-head h2{font-size:2rem}
+  .beat-text h3{font-size:1.6rem}
+}
+
+/* ---------- Drag a groove into your DAW: a small looping demo ---------- */
+.dnd-block{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.85fr);gap:40px;align-items:center;
+  margin:0 0 64px;padding:30px;border:1px solid color-mix(in srgb, var(--g-hats) 35%, var(--border));border-radius:14px;
+  background:linear-gradient(120deg, rgba(139,209,124,0.06), var(--panel) 55%);
+  --tc:var(--g-hats);
+}
+.dnd-text h3{font-size:2rem;line-height:1.05;margin:0 0 12px}
+.dnd-text p{margin:0 0 14px;color:var(--muted);font-size:1.04rem;line-height:1.62}
+.dnd-text p strong{color:var(--text);font-weight:600}
+.dnd-points{list-style:none;margin:0;padding:0}
+.dnd-points li{position:relative;padding:5px 0 5px 20px;color:var(--soft);font-size:0.98rem;line-height:1.5}
+.dnd-points li::before{content:"";position:absolute;left:2px;top:12px;width:7px;height:7px;border-radius:999px;background:var(--tc)}
+.beat-text strong{color:var(--text);font-weight:600}
+
+.dnd{position:relative;aspect-ratio:16/6;container-type:inline-size;font-size:max(9px, 1.25cqw)}
+.dnd > *{position:absolute}
+.dnd-app,.dnd-daw{top:0;height:100%;background:var(--bg-deep);border:1px solid var(--border-strong);border-radius:10px}
+.dnd-app{left:0;width:31%}
+.dnd-daw{left:35%;width:65%}
+.dnd-label{
+  position:absolute;left:5%;top:7%;display:flex;align-items:center;gap:6px;white-space:nowrap;
+  font-family:var(--condensed);font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);font-size:0.9em;
+}
+.dnd-daw .dnd-label{left:3%}
+.dnd-ruler{position:absolute;left:23.1%;width:75.4%;top:21%;display:grid;grid-template-columns:repeat(4,1fr)}
+.dnd-ruler span{font-family:var(--mono);font-size:0.85em;color:var(--muted);border-left:1px solid var(--border-strong);padding-left:4px;line-height:1}
+
+.dnd-tile,.dnd-ghost,.dnd-clip{display:flex;flex-direction:column;border-radius:6px;overflow:hidden}
+.dnd-tile,.dnd-ghost{left:3%;top:28%;width:25%;height:48%;padding:2.2% 2.4%;background:var(--raised);border:1px solid var(--border-strong)}
+.dnd-tile{border-color:color-mix(in srgb, var(--g-hats) 55%, var(--border-strong))}
+.dnd-name{font-family:var(--condensed);font-weight:700;font-size:1.25em;line-height:1.1;color:var(--text)}
+.dnd-meta{font-family:var(--mono);font-size:0.72em;overflow:hidden;text-overflow:ellipsis;color:var(--muted);white-space:nowrap;margin-top:2px}
+.dnd-hits{display:block;width:100%;flex:1;min-height:0;margin-top:6%}
+
+.dnd-trackname{
+  left:36.5%;width:12.5%;padding:0.6% 0.8%;font-family:var(--condensed);font-weight:700;font-size:1em;color:var(--soft);
+  border-right:1px solid var(--border-strong);
+}
+.dnd-trackname small{display:block;font-family:var(--mono);font-weight:400;font-size:0.72em;color:var(--muted);white-space:nowrap}
+.dnd-trackname.t1,.dnd-lane.t1{top:32%;height:30%}
+.dnd-trackname.t2,.dnd-lane.t2{top:66%;height:24%}
+.dnd-lane{
+  left:50%;width:49%;border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+  background-image:repeating-linear-gradient(90deg, var(--border) 0 1px, transparent 1px 25%);
+}
+.dnd-bass{position:absolute;left:0;top:14%;bottom:14%;width:74%;border-radius:4px;background:color-mix(in srgb, var(--g-toms) 22%, transparent);border:1px solid color-mix(in srgb, var(--g-toms) 45%, transparent)}
+.dnd-clip{
+  left:50.4%;top:34%;width:48.2%;height:26%;padding:0.6% 1%;
+  background:color-mix(in srgb, var(--g-hats) 16%, var(--bg-deep));border:1px solid var(--g-hats);
+}
+.dnd-clipname{font-family:var(--condensed);font-weight:700;font-size:0.85em;color:var(--g-hats);line-height:1}
+.dnd-clip .dnd-hits{margin-top:2%}
+
+.dnd-path{left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.dnd-path path{fill:none;stroke:var(--g-hats);stroke-width:2;stroke-dasharray:8 8;opacity:.75;vector-effect:non-scaling-stroke}
+.dnd-path path.head{stroke-dasharray:none;stroke-linecap:round;stroke-linejoin:round}
+
+.dnd-ghost{display:none;box-shadow:0 14px 30px rgba(0,0,0,0.55);border-color:var(--g-hats);z-index:2}
+.dnd-cursor{position:absolute;right:-6%;bottom:-16%;width:max(14px, 2.2cqw);height:auto;fill:#fff;stroke:#000;stroke-width:1}
+
+@media (prefers-reduced-motion:no-preference){
+  .dnd-ghost{display:flex;overflow:visible;animation:dndGhost 5.6s cubic-bezier(.45,.05,.35,1) infinite}
+  .dnd-clip{animation:dndClip 5.6s ease infinite}
+  .dnd-lane.t1{animation:dndLane 5.6s ease infinite}
+  .dnd-path{animation:dndPath 5.6s ease infinite}
+  @keyframes dndGhost{
+    0%,8%{left:3%;top:28%;opacity:0;transform:none}
+    14%{left:3%;top:28%;opacity:1;transform:translate(6%,-8%) rotate(-2deg)}
+    50%{left:51%;top:24%;opacity:1;transform:rotate(-2deg)}
+    56%{left:51%;top:27%;opacity:0;transform:none}
+    100%{left:51%;top:27%;opacity:0}
+  }
+  @keyframes dndClip{0%,52%{opacity:0;transform:scaleY(.8)} 58%,90%{opacity:1;transform:none} 100%{opacity:0}}
+  @keyframes dndLane{0%,24%{background-color:transparent} 32%,52%{background-color:rgba(139,209,124,0.1)} 60%,100%{background-color:transparent}}
+  @keyframes dndPath{0%,10%{opacity:.25} 20%,50%{opacity:1} 62%,100%{opacity:.25}}
+}
+
+@container (max-width:480px){
+  .dnd-meta{display:none}
+}
+@container (max-width:400px){
+  .dnd-trackname small{display:none}
+  .dnd-label{font-size:0.8em;letter-spacing:0.08em}
+}
+@media (max-width:900px){
+  .dnd-block{grid-template-columns:1fr;gap:26px;padding:22px}
+}
+@media (max-width:640px){
+  .dnd-block{padding:18px}
+  .dnd-text h3{font-size:1.6rem}
+}
