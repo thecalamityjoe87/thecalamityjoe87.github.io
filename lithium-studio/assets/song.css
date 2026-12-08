@@ -11,7 +11,7 @@
 /* the text column is as wide as the headline; the screenshot gets the rest */
 .s-hero-text{width:min-content}
 .s-hero .badge{margin-bottom:22px}
-.s-hero h1{font-size:3rem;line-height:.95;margin:0 0 22px;text-transform:uppercase;letter-spacing:0.01em}
+.s-hero h1{font-size:3.25rem;line-height:.95;margin:0 0 22px;text-transform:uppercase;letter-spacing:0.01em}
 .s-hero h1 > *{display:block;white-space:nowrap}
 .s-hero h1 em{font-style:normal;color:var(--accent)}
 .s-hero .lead{margin:0 0 26px;max-width:50ch;font-size:1.12rem}
@@ -159,7 +159,7 @@
 #contact.coda{padding-bottom:84px}
 
 @media (max-width:1000px){
-  .s-hero h1{font-size:2.7rem}
+  .s-hero h1{font-size:2.8rem}
 }
 @media (max-width:900px){
   .s-hero{grid-template-columns:1fr;gap:40px;padding:40px 0 60px}
