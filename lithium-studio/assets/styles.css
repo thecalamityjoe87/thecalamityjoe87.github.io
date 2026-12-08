@@ -100,23 +100,9 @@ a{color:inherit}
 section{padding:84px 0;scroll-margin-top:40px}
 section + section{border-top:1px solid var(--border)}
 
-.eyebrow{
-  display:inline-flex;align-items:center;gap:10px;margin-bottom:12px;
-  font-family:var(--condensed);font-size:0.95rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;
-  color:var(--tc,var(--accent));
-}
-.eyebrow .num{font-family:var(--mono);font-weight:500;letter-spacing:0;font-size:0.85rem}
-.eyebrow .num::after{content:"";display:inline-block;width:18px;height:1px;background:currentColor;margin-left:10px;vertical-align:middle;opacity:.7}
-
 h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
-.section-head{text-align:center;max-width:680px;margin:0 auto 48px}
-.section-head h2{font-size:2.8rem;line-height:1.05;margin:0 0 14px}
-.section-head p{color:var(--muted);margin:0;font-size:1.1rem;line-height:1.6}
-.section-head p a{color:var(--accent);text-decoration:none;font-weight:600}
-.section-head p a:hover{text-decoration:underline}
 
 /* ---------- Hero ---------- */
-.hero{text-align:center;padding:60px 0 76px;border-top:none}
 .badge{
   display:inline-flex;align-items:center;gap:9px;font-size:0.88rem;font-weight:500;color:var(--soft);
   background:var(--panel);border:1px solid var(--border-strong);
@@ -125,12 +111,8 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 /* the record light of an armed track */
 .badge .dot{width:7px;height:7px;border-radius:999px;background:var(--record);box-shadow:0 0 10px var(--record)}
 .badge .mono{color:var(--accent);font-size:0.82rem}
-.hero h1{font-size:4.8rem;line-height:0.95;margin:0 0 24px;text-transform:uppercase;letter-spacing:0.01em}
-.hero h1 > *{display:block;white-space:nowrap}
-.hero h1 em{font-style:normal;color:var(--accent)}
 .lead{color:var(--muted);max-width:62ch;margin:0 auto 34px;font-size:1.2rem;line-height:1.6}
 .lead strong{color:var(--text);font-weight:600}
-.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:0}
 .platforms{margin:18px 0 0;color:var(--muted);font-size:0.95rem}
 
 .btn{
@@ -157,14 +139,6 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 .lcd-cell.pos .lcd-value{color:var(--accent);min-width:4ch}
 .lcd-label{font-family:var(--condensed);font-weight:600;font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-top:2px}
 
-/* Hero screenshot, lit from behind in the playhead's cyan */
-.hero-shot{position:relative;margin:60px auto 0;max-width:1200px}
-.hero-shot::before{
-  content:"";position:absolute;inset:6% 4% -6%;z-index:-1;
-  background:radial-gradient(closest-side, rgba(60,196,214,0.2), transparent);
-  filter:blur(46px);
-}
-
 /* ---------- Video ---------- */
 .video{
   position:relative;max-width:1040px;margin:0 auto;aspect-ratio:16/9;
@@ -188,9 +162,6 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 }
 .video-play svg{width:32px;height:32px;margin-left:5px}
 .video-facade:hover .video-play{transform:translate(-50%,-50%) scale(1.06);box-shadow:0 0 0 14px rgba(60,196,214,0.22),0 16px 40px rgba(0,0,0,0.5)}
-.video-note{text-align:center;margin:20px 0 0;color:var(--muted);font-size:0.95rem}
-.video-note a{color:var(--accent);text-decoration:none;font-weight:600}
-.video-note a:hover{text-decoration:underline}
 
 /* ---------- Features: a song arrangement, one region per feature ---------- */
 .arr{
@@ -374,40 +345,11 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 
 /* ---------- Tour ---------- */
 .screen-card{cursor:zoom-in}
-.screen-card img{display:block;width:100%;height:auto;transform:scale(var(--grow-scale,1))}
+.screen-card img{display:block;width:100%;height:auto;}
 .shot img{
   border-radius:12px;border:1px solid rgba(255,255,255,0.07);
   box-shadow:0 30px 70px rgba(0,0,0,0.55),0 0 0 1px rgba(0,0,0,0.6);
 }
-
-#tour{
-  width:100vw;position:relative;left:50%;transform:translateX(-50%);
-  max-width:1400px;padding-left:28px;padding-right:28px;
-}
-.showcase{display:flex;flex-direction:column}
-.showcase-row{display:flex;align-items:center;gap:56px;padding:44px 0}
-.showcase-row.reverse{flex-direction:row-reverse}
-.showcase-media{flex:1 1 64%;min-width:0;transition:transform .22s ease}
-.showcase-media:hover{transform:translateY(-4px)}
-.showcase-text{flex:1 1 30%;min-width:0}
-.showcase-text h3{font-size:2.1rem;line-height:1.05;margin:0 0 14px}
-.showcase-text p{margin:0 0 12px;color:var(--muted);font-size:1.06rem;line-height:1.65}
-.showcase-text ul{margin:14px 0 0;padding:0;list-style:none;color:var(--soft);font-size:1rem}
-.showcase-text li{padding:5px 0 5px 22px;position:relative;line-height:1.5}
-.showcase-text li::before{
-  content:"";position:absolute;left:2px;top:12px;width:8px;height:8px;border-radius:999px;
-  background:var(--tc,var(--accent));
-}
-/* a dialog or panel shot: narrower than a whole window */
-.showcase-row .showcase-media.panel{flex:1 1 52%}
-.showcase-row.compact{justify-content:center;gap:64px}
-.showcase-row.compact .showcase-media{flex:0 1 46%;max-width:560px}
-.showcase-row.compact .showcase-text{flex:0 1 440px}
-
-/* a wide strip of the bottom panel, centered under its text */
-.showcase-feature{padding:52px 0;text-align:center}
-.showcase-feature .showcase-text{max-width:660px;margin:0 auto 34px}
-.showcase-feature .showcase-media{max-width:1100px;margin:0 auto}
 
 /* The amp's six voices */
 .voice-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;list-style:none;margin:30px auto 0;padding:0;max-width:1100px}
@@ -417,24 +359,6 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 }
 .voice strong{display:block;font-family:var(--condensed);font-weight:700;font-size:1.02rem;letter-spacing:0.16em;text-transform:uppercase;color:#e9c27a}
 .voice span{display:block;margin-top:4px;color:var(--muted);font-size:0.9rem;line-height:1.45}
-
-/* Callout: a single feature with its own banner in the tour */
-.callout{
-  display:flex;align-items:center;gap:28px;margin:28px auto;max-width:1060px;
-  background:linear-gradient(120deg, color-mix(in srgb, var(--tc,var(--accent)) 9%, transparent), var(--panel) 55%);
-  border:1px solid var(--border);border-radius:14px;padding:28px 32px;
-}
-.callout-icon{
-  flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:12px;
-  color:var(--tc,var(--accent));background:color-mix(in srgb, var(--tc,var(--accent)) 12%, transparent);
-}
-.callout-icon svg{width:28px;height:28px}
-.callout-body{flex:1 1 auto;min-width:0}
-.callout-body .eyebrow{margin-bottom:6px}
-.callout-body h3{margin:0 0 8px;font-size:1.8rem;line-height:1.05}
-.callout-body p{margin:0;color:var(--muted);font-size:1rem;line-height:1.6}
-.callout-body p + p{margin-top:8px}
-.callout .btn{flex:0 0 auto}
 
 /* ---------- Download ---------- */
 .download-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
@@ -495,21 +419,9 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 .note + .note{margin-top:12px}
 
 /* ---------- Open source ---------- */
-.credits{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:0 auto;padding:0;max-width:860px}
-.credits a,.credits span{
-  display:inline-block;padding:8px 15px;border-radius:999px;text-decoration:none;font-size:0.95rem;font-weight:500;
-  background:var(--panel);border:1px solid var(--border-strong);color:var(--soft);
-  transition:border-color .15s ease,color .15s ease;
-}
-.credits a:hover{border-color:var(--accent);color:var(--text)}
 .credits-note{text-align:center;color:var(--muted);font-size:0.96rem;line-height:1.65;max-width:680px;margin:26px auto 0}
-.credits-note a,.contact a{color:var(--accent);text-decoration:none;font-weight:600}
-.credits-note a:hover,.contact a:hover{text-decoration:underline}
-
-.contact{text-align:center}
-.contact h2{font-size:2.8rem;margin:0 0 14px;line-height:1.05}
-.contact p{color:var(--muted);margin:6px 0;font-size:1.05rem}
-.contact a{overflow-wrap:anywhere}
+.credits-note a{color:var(--accent);text-decoration:none;font-weight:600}
+.credits-note a:hover{text-decoration:underline}
 
 /* ---------- Footer ---------- */
 .site-footer{padding:32px 0 40px;text-align:center;color:var(--muted);font-size:0.92rem;border-top:1px solid var(--border)}
@@ -530,8 +442,6 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 .reveal{opacity:1;transform:none}
 
 @media (prefers-reduced-motion:no-preference){
-  .screen-card img{transition:transform .12s linear}
-
   .reveal{
     opacity:0;transform:translateY(22px);
     transition:opacity .7s cubic-bezier(.16,.8,.3,1),transform .7s cubic-bezier(.16,.8,.3,1);
@@ -577,21 +487,13 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
   .nav-tabs{display:none}
 }
 @media (max-width:900px){
-  .hero h1{font-size:3.8rem}
-  .showcase-row,.showcase-row.reverse{flex-direction:column;gap:26px;padding:30px 0}
-  .showcase-row.compact .showcase-media{flex-basis:auto;width:100%}
-  .showcase-row.compact .showcase-text{flex-basis:auto}
-  .showcase-text{text-align:center}
-  .showcase-text ul{display:inline-block;text-align:left}
   .steps{grid-template-columns:1fr}
-  .callout{flex-direction:column;text-align:center;gap:18px;padding:26px 22px}
 }
 @media (max-width:640px){
   body{font-size:16px}
   .video-play{width:68px;height:68px}
   .video-play svg{width:26px;height:26px}
   .wrap{padding:0 16px}
-  #tour{padding-left:16px;padding-right:16px}
   section{padding:58px 0}
   .content{padding-top:76px}
   .site-header .wrap{padding:10px 16px}
@@ -599,17 +501,11 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
   .brand img{width:30px;height:30px}
   .download-grid{grid-template-columns:1fr}
   .voice-grid{grid-template-columns:repeat(2,1fr)}
-  .hero{padding:40px 0 56px}
-  .hero h1{font-size:min(2.6rem, calc((100vw - 32px) / 9.3))}
   .lead{font-size:1.06rem}
-  .section-head h2,.contact h2{font-size:2.1rem}
-  .showcase-text h3{font-size:1.75rem}
-  .callout-body h3{font-size:1.55rem}
   .lcd{padding:4px}
   .lcd-cell{padding:2px 9px}
   .lcd-value{font-size:1rem}
   .lcd-label{font-size:0.62rem;letter-spacing:0.12em}
   .lcd-cell.key{display:none}
-  .hero-shot{margin-top:40px}
   .steps li{padding-left:58px}
 }

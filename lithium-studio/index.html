@@ -16,10 +16,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=2">
+  <link rel="stylesheet" href="assets/styles.css?v=3">
+  <link rel="stylesheet" href="assets/song.css?v=3">
   <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body class="sp">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="#home" aria-label="Lithium Studio, back to top">
@@ -28,10 +29,11 @@
       </a>
       <nav class="top-nav" aria-label="Main">
         <div class="nav-tabs">
-          <a href="#video">Video</a>
-          <a href="#features">Features</a>
-          <a href="#tour">Tour</a>
-          <a href="#download">Download</a>
+          <a href="#write">Write</a>
+          <a href="#record">Record</a>
+          <a href="#shape">Shape</a>
+          <a href="#finish">Finish</a>
+          <a href="#download">Get it</a>
         </div>
         <a class="icon-link" href="https://github.com/thecalamityjoe87/LithiumStudio" target="_blank" rel="noopener" aria-label="GitHub repository">
           <svg viewBox="0 0 16 16" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -41,44 +43,34 @@
   </header>
 
   <main class="wrap content" id="home">
-    <section class="hero">
-      <span class="badge hero-in" style="--hero-delay:0s"><span class="dot" aria-hidden="true"></span><span class="mono">v0.15.5</span> Alpha, in active development</span>
-      <h1 class="hero-in" style="--hero-delay:.08s"><span>Make music,</span> <em>simply.</em> <span>Free and open source.</span></h1>
-      <p class="lead hero-in" style="--hero-delay:.16s"><strong>A free, open-source music studio for making songs.</strong> Instrument and audio tracks, a virtual drummer, a guitar pedalboard and amp, pitch correction for vocals, and a library of sounds and loops, in the spirit of GarageBand.</p>
+    <section class="s-hero">
+      <div class="s-hero-text">
+        <span class="badge hero-in" style="--hero-delay:0s"><span class="dot" aria-hidden="true"></span><span class="mono">v0.15.5</span> Alpha, in active development</span>
+        <h1 class="hero-in" style="--hero-delay:.08s"><span>Make music,</span> <em>simply.</em> <span>Free and open source.</span></h1>
+        <p class="lead hero-in" style="--hero-delay:.16s"><strong>A free, open-source music studio for making songs.</strong> Instrument and audio tracks, a virtual drummer, a guitar pedalboard and amp, pitch correction for vocals, and a library of sounds and loops, in the spirit of GarageBand.</p>
 
-      <div class="lcd hero-in" style="--hero-delay:.24s" aria-hidden="true">
-        <div class="lcd-cell pos"><span class="lcd-value" id="lcd-pos">10.3</span><span class="lcd-label">Bar · Beat</span></div>
-        <div class="lcd-cell"><span class="lcd-value">120.0</span><span class="lcd-label">BPM</span></div>
-        <div class="lcd-cell"><span class="lcd-value">4/4</span><span class="lcd-label">Time</span></div>
-        <div class="lcd-cell key"><span class="lcd-value">C maj</span><span class="lcd-label">Key</span></div>
+        <div class="lcd hero-in" style="--hero-delay:.24s" aria-hidden="true">
+          <div class="lcd-cell pos"><span class="lcd-value" id="lcd-pos">10.3</span><span class="lcd-label">Bar · Beat</span></div>
+          <div class="lcd-cell"><span class="lcd-value">120.0</span><span class="lcd-label">BPM</span></div>
+          <div class="lcd-cell"><span class="lcd-value">4/4</span><span class="lcd-label">Time</span></div>
+          <div class="lcd-cell key"><span class="lcd-value">C maj</span><span class="lcd-label">Key</span></div>
+        </div>
+
+        <p class="quick-dl hero-in" style="--hero-delay:.32s">
+          Download v0.15.5 for <a href="https://github.com/thecalamityjoe87/LithiumStudio/releases/download/v0.15.5/Lithium_Studio-0.15.5-linux-x86_64.tar.gz">Linux</a>, <a href="https://github.com/thecalamityjoe87/LithiumStudio/releases/download/v0.15.5/Lithium_Studio-0.15.5-windows-setup.exe">Windows</a> or <a href="https://github.com/thecalamityjoe87/LithiumStudio/releases/download/v0.15.5/Lithium_Studio-0.15.5-macos.pkg">macOS</a>, or <a href="#download">see every option</a>.
+        </p>
+        <p class="platforms hero-in" style="--hero-delay:.36s">GNU GPLv3 · The sibling of <a href="../lithium-drums/">Lithium Drums</a></p>
       </div>
-
-      <p class="actions hero-in" style="--hero-delay:.32s">
-        <a class="btn primary" href="#download">
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l5 5 5-5M8 1v13"/></svg>
-          Download
-        </a>
-        <a class="btn ghost" href="#video">
-          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
-          Watch the tour
-        </a>
-        <a class="btn ghost" href="https://github.com/thecalamityjoe87/LithiumStudio" target="_blank" rel="noopener">
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4L1 8l4 4M11 4l4 4-4 4"/></svg>
-          View on GitHub
-        </a>
-      </p>
-      <p class="platforms hero-in" style="--hero-delay:.36s">Linux, Windows and macOS · GNU GPLv3 · The sibling of <a href="../lithium-drums/">Lithium Drums</a></p>
-
-      <div class="hero-shot shot screen-card hero-in" style="--hero-delay:.44s">
+      <figure class="s-hero-shot shot screen-card hero-in" style="--hero-delay:.2s">
         <img src="assets/arrangement.webp" width="1600" height="1000" alt="The main window: a drummer, bass, guitar, piano and vocal track arranged into Intro, Verse and Chorus sections, with the Drummer's controls below" fetchpriority="high">
-      </div>
+      </figure>
     </section>
 
-    <section id="video">
-      <div class="section-head reveal">
-        <span class="eyebrow">Feature tour</span>
-        <h2>See it, and hear it</h2>
-        <p>A walk through a song from start to finish: templates and tracks, the timeline, sounds and loops, editing notes and audio, the guitar rig, mixing and exporting.</p>
+    <section class="s-intro" id="video">
+      <div class="s-intro-text reveal">
+        <h2>One song, start to finish</h2>
+        <p>Lithium Studio is laid out the way a song gets made. You write it, record it, shape it and finish it, and this page follows the same order, one part at a time.</p>
+        <p><strong>See it, and hear it.</strong> The video walks through a whole song: templates and tracks, the timeline, sounds and loops, editing notes and audio, the guitar rig, mixing and exporting. Or <a href="https://www.youtube.com/watch?v=UwhFv_xAIkM" target="_blank" rel="noopener">watch it on YouTube</a>.</p>
       </div>
       <div class="video reveal" id="video-player">
         <button class="video-facade" type="button" data-video="UwhFv_xAIkM" aria-label="Play the Lithium Studio feature tour video">
@@ -86,14 +78,12 @@
           <span class="video-play" aria-hidden="true"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></svg></span>
         </button>
       </div>
-      <p class="video-note reveal">Or <a href="https://www.youtube.com/watch?v=UwhFv_xAIkM" target="_blank" rel="noopener">watch it on YouTube</a>.</p>
     </section>
 
-    <section id="features">
-      <div class="section-head reveal">
-        <span class="eyebrow">Features</span>
-        <h2>A whole song's worth of features</h2>
-        <p>Every region below is something Lithium Studio does. Press play and the playhead runs through them, or click any region to jump straight to it.</p>
+    <section class="s-map" id="features">
+      <div class="s-head reveal">
+        <h2>The whole song at a glance</h2>
+        <p>Each region is something Lithium Studio does. Press play and the playhead runs through them, or click a region to jump straight to it.</p>
       </div>
 
       <div class="arr reveal" id="arr">
@@ -165,7 +155,7 @@
             </div>
             <div class="feat-side">
               <ul class="feat-tags"><li>MIDI keyboard</li><li>Computer keys</li><li>On-screen keys</li><li>Count-in</li></ul>
-              <a class="feat-more" href="#tour-start">See it in the tour</a>
+              <a class="feat-more" href="#tour-start">See it below</a>
             </div>
           </article>
           <article class="feat" id="feat-2" style="--tc:var(--t-loops)">
@@ -196,7 +186,7 @@
             </div>
             <div class="feat-side">
               <ul class="feat-tags"><li>Rock</li><li>Pop</li><li>Funk &amp; Soul</li><li>Hip-Hop</li><li>Songwriter</li></ul>
-              <a class="feat-more" href="#tour-drummer">See it in the tour</a>
+              <a class="feat-more" href="#tour-drummer">See it below</a>
             </div>
           </article>
           <article class="feat" id="feat-5" style="--tc:var(--t-guitar)">
@@ -207,7 +197,7 @@
             </div>
             <div class="feat-side">
               <ul class="feat-tags"><li>20 pedals</li><li>6 amp voices</li><li>Tuner</li><li>Noise gate</li></ul>
-              <a class="feat-more" href="#tour-rig">See it in the tour</a>
+              <a class="feat-more" href="#tour-rig">See it below</a>
             </div>
           </article>
           <article class="feat" id="feat-6" style="--tc:var(--t-audio)">
@@ -218,7 +208,7 @@
             </div>
             <div class="feat-side">
               <ul class="feat-tags"><li>Lock to key</li><li>Follow MIDI</li><li>Pitch editor</li></ul>
-              <a class="feat-more" href="#tour-tune">See it in the tour</a>
+              <a class="feat-more" href="#tour-tune">See it below</a>
             </div>
           </article>
           <article class="feat" id="feat-7" style="--tc:var(--t-guitar)">
@@ -229,7 +219,7 @@
             </div>
             <div class="feat-side">
               <ul class="feat-tags"><li>Move hits</li><li>Quantize audio</li></ul>
-              <a class="feat-more" href="#tour-editor">See it in the tour</a>
+              <a class="feat-more" href="#tour-editor">See it below</a>
             </div>
           </article>
           <article class="feat" id="feat-8" style="--tc:var(--t-loops)">
@@ -240,7 +230,7 @@
             </div>
             <div class="feat-side">
               <ul class="feat-tags"><li>Lithium Basics</li><li>Manage Sounds</li><li>Freesound</li></ul>
-              <a class="feat-more" href="#tour-sounds">See it in the tour</a>
+              <a class="feat-more" href="#tour-sounds">See it below</a>
             </div>
           </article>
           <article class="feat" id="feat-9" style="--tc:var(--t-keys)">
@@ -261,7 +251,7 @@
             </div>
             <div class="feat-side">
               <ul class="feat-tags"><li>WAV</li><li>FLAC</li><li>OGG</li><li>MP3</li><li>Stems</li></ul>
-              <a class="feat-more" href="#tour-mixer">See it in the tour</a>
+              <a class="feat-more" href="#tour-mixer">See it below</a>
             </div>
           </article>
           <article class="feat" id="feat-11" style="--tc:var(--t-drums)">
@@ -272,7 +262,7 @@
             </div>
             <div class="feat-side">
               <ul class="feat-tags"><li>.lisession</li><li>Linux</li><li>Windows</li><li>macOS</li></ul>
-              <a class="feat-more" href="#tour-sessions">See it in the tour</a>
+              <a class="feat-more" href="#tour-sessions">See it below</a>
             </div>
           </article>
           <article class="feat" id="feat-12" style="--tc:var(--t-audio)">
@@ -289,18 +279,24 @@
       </div>
     </section>
 
-    <section id="tour">
-      <div class="section-head reveal">
-        <span class="eyebrow">Tour</span>
-        <h2>A closer look</h2>
-        <p>Click any screenshot to see it full size.</p>
+    <div class="song" id="song">
+      <div class="ruler" aria-hidden="true">
+        <div class="ruler-head"><span class="ruler-pos mono" id="song-pos">01.1</span><span class="ruler-line"></span></div>
       </div>
 
-      <div class="showcase">
-        <div id="tour-start" class="showcase-row compact reveal" style="--tc:var(--t-keys)">
-          <div class="showcase-media shot screen-card"><img src="assets/templates.webp" width="890" height="700" alt="The New Session window: Empty Session, Keyboard Collection, Voice, Beat and Songwriter templates, with tempo, time signature and key below" loading="lazy"></div>
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">01</span>Start a song</span>
+      <!-- Write -->
+      <section class="part" id="write" style="--tc:var(--t-keys)">
+        <span class="lane" aria-hidden="true"><span>Write</span></span>
+        <header class="part-head reveal">
+          <span class="part-tag"><b>Write</b><span class="mono">Bars 01–06</span></span>
+          <h2>Get the idea down</h2>
+          <p>Start from a template, play a part in, or drop in a loop. Mark the intro, verse and chorus, then move whole sections around as the song takes shape.</p>
+        </header>
+
+        <div class="take small reveal" id="tour-start">
+          <figure class="take-shot shot screen-card"><img src="assets/templates.webp" width="890" height="700" alt="The New Session window: Empty Session, Keyboard Collection, Voice, Beat and Songwriter templates, with tempo, time signature and key below" loading="lazy"></figure>
+          <div class="take-text">
+            <span class="tag">Templates</span>
             <h3>From a blank page to playing in seconds</h3>
             <p>Start from a template, from an empty session with one instrument to a full songwriter band, with the tempo, time and key already set.</p>
             <ul>
@@ -311,56 +307,68 @@
           </div>
         </div>
 
-        <div id="tour-sounds" class="showcase-row reverse reveal" style="--tc:var(--t-strings)">
-          <div class="showcase-media panel shot screen-card"><img src="assets/sounds.webp" width="1180" height="760" alt="The Manage Sounds window: categories on the left, sound packs as cards under category headings, and the chosen pack's size, license and Download button on the right" loading="lazy"></div>
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">02</span>Sounds</span>
-            <h3>Find a sound, drop it in</h3>
-            <p>Browse keys, drums, bass, synths, strings and more in the library beside the timeline, search every pack at once, and drag a sound or loop onto a track.</p>
-            <p>Lithium Basics comes with the app. Sounds › Manage Sounds… lists every other pack to download, update or remove, with its size, credits and license.</p>
+        <div class="pair">
+          <div class="reveal">
+            <span class="tag">Play</span>
+            <h3>Play and record</h3>
+            <p>Play instruments from a MIDI keyboard, your computer keyboard or the on-screen keys, or record a mic, a guitar or a stereo source, with a count-in if you like.</p>
+          </div>
+          <div class="reveal" style="--tc:var(--t-bass)">
+            <span class="tag">Sections</span>
+            <h3>Song sections</h3>
+            <p>Mark the intro, verse and chorus above your tracks, then drag a section to move its music on every track, or Alt-drag to copy it.</p>
           </div>
         </div>
 
-        <div class="callout reveal" style="--tc:var(--t-loops)">
-          <div class="callout-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M8 11h6M11 8v6"/></svg></div>
-          <div class="callout-body">
-            <span class="eyebrow">Freesound</span>
+        <div class="take flip reveal" id="tour-sounds" style="--tc:var(--t-strings)">
+          <figure class="take-shot shot screen-card"><img src="assets/sounds.webp" width="1180" height="760" alt="The Manage Sounds window: categories on the left, sound packs as cards under category headings, and the chosen pack's size, license and Download button on the right" loading="lazy"></figure>
+          <div class="take-text">
+            <span class="tag">Sounds</span>
+            <h3>Find a sound, drop it in</h3>
+            <p>Browse keys, drums, bass, synths, strings and more in the library beside the timeline, search every pack at once, and drag a sound or loop onto a track.</p>
+            <p>Lithium Basics comes with the app. Sounds › Manage Sounds… lists every other pack to download, update or remove, with its size, credits and license.</p>
+            <ul>
+              <li>Loops follow your song's key and tempo</li>
+              <li>The tempo and time signature can change partway through</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="aside reveal" style="--tc:var(--t-loops)">
+          <div>
+            <span class="tag">Freesound</span>
             <h3>Thousands more loops, free</h3>
             <p>Get a free API key from Freesound.org, paste it into Lithium Studio, and the loop browser searches Freesound's community library alongside your own packs. Only loops you're free to use (CC0 and CC BY) are listed, and each one you add is saved with credit to its author.</p>
           </div>
           <a class="btn ghost" href="https://freesound.org/apiv2/apply/" target="_blank" rel="noopener">Get a free key</a>
         </div>
 
-        <div id="tour-drummer" class="showcase-feature reveal" style="--tc:var(--t-drums)">
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">03</span>Drummer</span>
+        <div class="strip reveal" id="tour-drummer" style="--tc:var(--t-drums)">
+          <div class="strip-text">
+            <span class="tag">Drummer</span>
             <h3>A drummer who plays along</h3>
             <p>Pick Rock, Pop, Funk &amp; Soul, Hip-Hop or Songwriter, then drag the puck between simple and complex, soft and loud. Choose which pieces play and whether it keeps time on the hi-hat or the ride. It plays grooves real drummers recorded for the Groove MIDI Dataset, adds a fill before each section, and turns into an ordinary MIDI region whenever you'd rather edit the notes yourself.</p>
           </div>
-          <div class="showcase-media shot screen-card"><img src="assets/drummer.webp" width="1008" height="233" alt="The Drummer's controls: Rock, Pop, Funk &amp; Soul, Hip-Hop and Songwriter styles, a Simple to Complex and Soft to Loud pad, the pieces it plays, hi-hat or ride time-keeping, and Fills and Swing knobs" loading="lazy"></div>
+          <figure class="take-shot shot screen-card"><img src="assets/drummer.webp" width="1008" height="233" alt="The Drummer's controls: Rock, Pop, Funk &amp; Soul, Hip-Hop and Songwriter styles, a Simple to Complex and Soft to Loud pad, the pieces it plays, hi-hat or ride time-keeping, and Fills and Swing knobs" loading="lazy"></figure>
         </div>
+      </section>
 
-        <div id="tour-editor" class="showcase-row reveal" style="--tc:var(--t-keys)">
-          <div class="showcase-media shot screen-card"><img src="assets/piano-roll.webp" width="1600" height="1000" alt="The piano roll: a piano track's chord region as note bars over a keyboard, with velocity stems below and quantize settings on the left" loading="lazy"></div>
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">04</span>Editor</span>
-            <h3>Shape every note</h3>
-            <p>Click to add a note, drag to move it, drag its end to resize it, and set how hard it's played in the velocity lane below.</p>
-            <ul>
-              <li>Quantize with your own strength and swing</li>
-              <li>Flex audio: move the hits in a recording, or quantize them</li>
-              <li>Draw automation for any track</li>
-            </ul>
-          </div>
-        </div>
+      <!-- Record -->
+      <section class="part" id="record" style="--tc:var(--t-audio)">
+        <span class="lane" aria-hidden="true"><span>Record</span></span>
+        <header class="part-head reveal">
+          <span class="part-tag"><b>Record</b><span class="mono">Bars 07–12</span></span>
+          <h2>Plug in and play</h2>
+          <p>Guitar and bass go through a pedalboard and an amp as you play, and a voice stays in key as you sing. Recordings go to disk as you play, so a take is never lost.</p>
+        </header>
 
-        <div id="tour-rig" class="showcase-feature reveal" style="--tc:var(--t-guitar)">
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">05</span>Rig</span>
+        <div class="strip reveal" id="tour-rig" style="--tc:var(--t-guitar)">
+          <div class="strip-text">
+            <span class="tag">Rig</span>
             <h3>A pedalboard and an amp, built in</h3>
             <p>Guitar and bass tracks play through a full signal chain: stompboxes in any order you drag them, then an amp and its speaker cabinet. There's a tuner in the display whenever you need it.</p>
           </div>
-          <div class="showcase-media shot screen-card"><img src="assets/rig.webp" width="1308" height="254" alt="The Rig tab: Yellow Drive, Super Fuzz and Shimmer Chorus pedals chained into the British amp with a 4x12 cabinet" loading="lazy"></div>
+          <figure class="take-shot shot screen-card"><img src="assets/rig.webp" width="1308" height="254" alt="The Rig tab: Yellow Drive, Super Fuzz and Shimmer Chorus pedals chained into the British amp with a 4x12 cabinet" loading="lazy"></figure>
           <ul class="voice-grid" aria-label="The amp's six voices">
             <li class="voice"><strong>Clean</strong><span>The most headroom, sparkling and clean</span></li>
             <li class="voice"><strong>Crunch</strong><span>Tweed tubes that break up as you dig in</span></li>
@@ -371,10 +379,10 @@
           </ul>
         </div>
 
-        <div class="showcase-row reverse compact reveal" style="--tc:var(--t-guitar)">
-          <div class="showcase-media shot screen-card"><img src="assets/pedals.webp" width="822" height="620" alt="The Add a pedal window: twenty stompboxes in Drive &amp; Boost, Fuzz &amp; Distortion, Filter &amp; Dynamics and Modulation groups" loading="lazy"></div>
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">06</span>Pedals</span>
+        <div class="take small flip reveal" style="--tc:var(--t-guitar)">
+          <figure class="take-shot shot screen-card"><img src="assets/pedals.webp" width="822" height="620" alt="The Add a pedal window: twenty stompboxes in Drive &amp; Boost, Fuzz &amp; Distortion, Filter &amp; Dynamics and Modulation groups" loading="lazy"></figure>
+          <div class="take-text">
+            <span class="tag">Pedals</span>
             <h3>Twenty stompboxes to choose from</h3>
             <p>Most of their sound comes from GxPlugins, Guitarix and KlonCentaur, each one checked against the original.</p>
             <ul>
@@ -386,30 +394,76 @@
           </div>
         </div>
 
-        <div id="tour-tune" class="showcase-row compact reveal" style="--tc:var(--t-audio)">
-          <div class="showcase-media shot screen-card"><img src="assets/tune.webp" width="584" height="298" alt="The Tune panel on a vocal track: Correction, Speed and Fine Tune knobs, the key, the notes it can land on, and Follow MIDI" loading="lazy"></div>
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">07</span>Tune</span>
+        <div class="take small reveal" id="tour-tune">
+          <figure class="take-shot shot screen-card"><img src="assets/tune.webp" width="584" height="298" alt="The Tune panel on a vocal track: Correction, Speed and Fine Tune knobs, the key, the notes it can land on, and Follow MIDI" loading="lazy"></figure>
+          <div class="take-text">
+            <span class="tag">Tune</span>
             <h3>Stay in key as you sing</h3>
             <p>Tune corrects a voice in real time, locked to the song's key, from a gentle, natural nudge to a hard, robotic snap.</p>
             <p>Choose which notes it can land on, or let it follow the notes of a MIDI track instead.</p>
           </div>
         </div>
 
-        <div class="showcase-feature reveal" style="--tc:var(--t-audio)">
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">08</span>Pitch</span>
+        <div class="strip reveal">
+          <div class="strip-text">
+            <span class="tag">Pitch</span>
             <h3>Every sung note, on its own row</h3>
             <p>Turn on Pitch for a recording and the editor shows each note you sang, with how far off it is. Drag one to a new pitch, double-click it to center it, snap the whole take to the key or smooth out its vibrato. Reset puts it back exactly the way it was sung.</p>
           </div>
-          <div class="showcase-media shot screen-card"><img src="assets/pitch.webp" width="1010" height="320" alt="The Pitch editor: each sung note drawn as a bar on its own row, with how far it is off pitch in cents" loading="lazy"></div>
+          <figure class="take-shot shot screen-card"><img src="assets/pitch.webp" width="1010" height="320" alt="The Pitch editor: each sung note drawn as a bar on its own row, with how far it is off pitch in cents" loading="lazy"></figure>
+        </div>
+      </section>
+
+      <!-- Shape -->
+      <section class="part" id="shape" style="--tc:var(--t-bass)">
+        <span class="lane" aria-hidden="true"><span>Shape</span></span>
+        <header class="part-head reveal">
+          <span class="part-tag"><b>Shape</b><span class="mono">Bars 13–18</span></span>
+          <h2>Tighten it up</h2>
+          <p>Fix the timing of a recording, tidy the notes of a part, and bring in the plug-ins and controllers you already own.</p>
+        </header>
+
+        <div class="take reveal" id="tour-editor" style="--tc:var(--t-keys)">
+          <figure class="take-shot shot screen-card"><img src="assets/piano-roll.webp" width="1600" height="1000" alt="The piano roll: a piano track's chord region as note bars over a keyboard, with velocity stems below and quantize settings on the left" loading="lazy"></figure>
+          <div class="take-text">
+            <span class="tag">Editor</span>
+            <h3>Shape every note</h3>
+            <p>Click to add a note, drag to move it, drag its end to resize it, and set how hard it's played in the velocity lane below.</p>
+            <ul>
+              <li>Quantize with your own strength and swing</li>
+              <li>Draw automation for any track</li>
+            </ul>
+          </div>
         </div>
 
-        <div id="tour-mixer" class="showcase-row reveal" style="--tc:var(--t-bass)">
-          <div class="showcase-media shot screen-card"><img src="assets/mixer.webp" width="1600" height="1000" alt="The Mixer tab: a channel strip per track with fader, pan, reverb and delay sends, and the master fader" loading="lazy"></div>
-          <div class="showcase-text">
-            <span class="eyebrow"><span class="num">09</span>Mixer</span>
-            <h3>Mix it, then share it</h3>
+        <div class="pair">
+          <div class="reveal" style="--tc:var(--t-guitar)">
+            <span class="tag">Flex</span>
+            <h3>Flex time</h3>
+            <p>Drag the hits in a recording to new places while the audio in between stretches to fit, or quantize them to the grid like notes.</p>
+          </div>
+          <div class="reveal" style="--tc:var(--t-keys)">
+            <span class="tag">Plug-ins</span>
+            <h3>Your plug-ins and gear</h3>
+            <p>VST3 and LV2 on Linux and Windows, VST3 and Audio Units on macOS, scanned in a helper process so one that crashes is just skipped. Controllers from Akai, Arturia, Novation and more are mapped out of the box.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Finish -->
+      <section class="part" id="finish" style="--tc:var(--t-synths)">
+        <span class="lane" aria-hidden="true"><span>Finish</span></span>
+        <header class="part-head reveal">
+          <span class="part-tag"><b>Finish</b><span class="mono">Bars 19–24</span></span>
+          <h2>Mix it, then share it</h2>
+          <p>Balance the tracks, add effects, and export the song or each track on its own. The whole session lives in one file you can send to anyone.</p>
+        </header>
+
+        <div class="take reveal" id="tour-mixer">
+          <figure class="take-shot shot screen-card"><img src="assets/mixer.webp" width="1600" height="1000" alt="The Mixer tab: a channel strip per track with fader, pan, reverb and delay sends, and the master fader" loading="lazy"></figure>
+          <div class="take-text">
+            <span class="tag">Mixer</span>
+            <h3>A channel strip for every track</h3>
             <p>Every track has a fader, pan and sends to a shared reverb and delay, plus an EQ and its own chain of effects.</p>
             <ul>
               <li>Compressor, limiter, gate, EQ, filter, distortion, reverb, echo, chorus, phaser, tremolo and pitch shift built in</li>
@@ -419,21 +473,23 @@
           </div>
         </div>
 
-        <div id="tour-sessions" class="callout reveal" style="--tc:var(--t-loops)">
-          <div class="callout-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 14v3M12 12v7M15 14v3"/></svg></div>
-          <div class="callout-body">
-            <span class="eyebrow">Sessions</span>
+        <div class="pair" id="tour-sessions">
+          <div class="reveal" style="--tc:var(--t-loops)">
+            <span class="tag">Sessions</span>
             <h3>One file, everything inside</h3>
             <p>Like a GarageBand project, a <span class="mono">.lisession</span> file holds your session and every recording, loop and audio file it uses, so it opens the same on Linux, Windows or macOS.</p>
-            <p>Your saved file only changes when you save, a recovery copy keeps up as you work, and recordings line up with the music on their own.</p>
+          </div>
+          <div class="reveal" style="--tc:var(--t-audio)">
+            <span class="tag">Recovery</span>
+            <h3>Never lose a take</h3>
+            <p>Your saved file only changes when you save, and a recovery copy keeps up as you work. If the app ever crashes, your unsaved work comes back, even a take that was cut short.</p>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
 
-    <section id="download">
-      <div class="section-head reveal">
-        <span class="eyebrow">Download</span>
+    <section class="s-get" id="download">
+      <div class="s-head reveal">
         <h2>Get Lithium Studio</h2>
         <p>Free for Linux, Windows and macOS. Each release is built and <a href="https://github.com/thecalamityjoe87/LithiumStudio/releases/tag/v0.15.5" target="_blank" rel="noopener">published on GitHub</a>, where you'll also find the AppImage, zip and dmg.</p>
       </div>
@@ -490,43 +546,46 @@
           <p>Start from <strong>Songwriter</strong> for a full band, or <strong>Empty Session</strong> to build up from one instrument.</p>
         </li>
       </ol>
-
       <p class="note reveal"><strong>Alpha software.</strong> Everything works, but expect rough edges and changes before 1.0, and please report anything that breaks. The installers aren't signed yet, which is why Windows and macOS warn you the first time.</p>
       <p class="note reveal"><strong>Coming from Ikaros Studio?</strong> Lithium Studio used to be called Ikaros Studio. The first time it starts, it moves your settings, session folder and sound packs over, and your <span class="mono">.iksession</span> files still open as they are.</p>
     </section>
 
-    <section id="credits">
-      <div class="section-head reveal">
-        <span class="eyebrow">Open source</span>
+    <section class="coda" id="credits">
+      <div class="reveal">
+        <span class="coda-kicker">Liner notes</span>
         <h2>Built on great work</h2>
         <p>Lithium Studio is free software under the GNU GPL v3 or later, and it stands on these projects. Thank you.</p>
       </div>
-      <ul class="credits reveal">
-        <li><a href="https://github.com/Tracktion/tracktion_engine" target="_blank" rel="noopener">Tracktion Engine</a></li>
-        <li><a href="https://juce.com" target="_blank" rel="noopener">JUCE</a></li>
-        <li><a href="https://sfz.tools/sfizz" target="_blank" rel="noopener">sfizz</a></li>
-        <li><a href="https://breakfastquay.com/rubberband" target="_blank" rel="noopener">Rubber Band</a></li>
-        <li><a href="https://github.com/brummer10/guitarix" target="_blank" rel="noopener">Guitarix</a></li>
-        <li><a href="https://github.com/brummer10" target="_blank" rel="noopener">GxPlugins</a></li>
-        <li><a href="https://github.com/jatinchowdhury18/KlonCentaur" target="_blank" rel="noopener">KlonCentaur</a></li>
-        <li><a href="https://github.com/x42/fat1.lv2" target="_blank" rel="noopener">fat1</a></li>
-        <li><a href="https://kokkinizita.linuxaudio.org" target="_blank" rel="noopener">zita-at1</a></li>
-        <li><a href="https://github.com/sevagh/pitch-detection" target="_blank" rel="noopener">pitch-detection</a></li>
-        <li><a href="https://magenta.tensorflow.org/datasets/groove" target="_blank" rel="noopener">Groove MIDI Dataset</a></li>
-        <li><a href="https://github.com/richgel999/miniz" target="_blank" rel="noopener">miniz</a></li>
-        <li><a href="https://lame.sourceforge.io" target="_blank" rel="noopener">LAME</a></li>
-        <li><a href="https://ardour.org" target="_blank" rel="noopener">Ardour MIDI maps</a></li>
-        <li><a href="https://fonts.google.com/specimen/Barlow" target="_blank" rel="noopener">Barlow</a></li>
-        <li><a href="https://www.ibm.com/plex/" target="_blank" rel="noopener">IBM Plex Mono</a></li>
-        <li><a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a></li>
-      </ul>
-      <p class="credits-note reveal">Sound packs carry their own licenses, shown in Manage Sounds. The full list, with every license, is in <a href="https://github.com/thecalamityjoe87/LithiumStudio/blob/main/CREDITS" target="_blank" rel="noopener">CREDITS</a>.</p>
+      <div class="reveal">
+        <ul class="liner">
+          <li><a href="https://github.com/Tracktion/tracktion_engine" target="_blank" rel="noopener">Tracktion Engine</a><span>audio engine</span></li>
+          <li><a href="https://juce.com" target="_blank" rel="noopener">JUCE</a><span>framework</span></li>
+          <li><a href="https://sfz.tools/sfizz" target="_blank" rel="noopener">sfizz</a><span>sampler</span></li>
+          <li><a href="https://breakfastquay.com/rubberband" target="_blank" rel="noopener">Rubber Band</a><span>time stretching</span></li>
+          <li><a href="https://github.com/brummer10/guitarix" target="_blank" rel="noopener">Guitarix</a><span>amp and pedals</span></li>
+          <li><a href="https://github.com/brummer10" target="_blank" rel="noopener">GxPlugins</a><span>pedals</span></li>
+          <li><a href="https://github.com/jatinchowdhury18/KlonCentaur" target="_blank" rel="noopener">KlonCentaur</a><span>overdrive</span></li>
+          <li><a href="https://github.com/x42/fat1.lv2" target="_blank" rel="noopener">fat1</a><span>pitch correction</span></li>
+          <li><a href="https://kokkinizita.linuxaudio.org" target="_blank" rel="noopener">zita-at1</a><span>pitch correction</span></li>
+          <li><a href="https://github.com/sevagh/pitch-detection" target="_blank" rel="noopener">pitch-detection</a><span>pitch detection</span></li>
+          <li><a href="https://magenta.tensorflow.org/datasets/groove" target="_blank" rel="noopener">Groove MIDI Dataset</a><span>grooves</span></li>
+          <li><a href="https://github.com/richgel999/miniz" target="_blank" rel="noopener">miniz</a><span>zip files</span></li>
+          <li><a href="https://lame.sourceforge.io" target="_blank" rel="noopener">LAME</a><span>MP3 export</span></li>
+          <li><a href="https://ardour.org" target="_blank" rel="noopener">Ardour MIDI maps</a><span>controllers</span></li>
+          <li><a href="https://fonts.google.com/specimen/Barlow" target="_blank" rel="noopener">Barlow</a><span>type</span></li>
+          <li><a href="https://www.ibm.com/plex/" target="_blank" rel="noopener">IBM Plex Mono</a><span>type</span></li>
+          <li><a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a><span>icons</span></li>
+        </ul>
+        <p class="credits-note">Sound packs carry their own licenses, shown in Manage Sounds. The full list, with every license, is in <a href="https://github.com/thecalamityjoe87/LithiumStudio/blob/main/CREDITS" target="_blank" rel="noopener">CREDITS</a>.</p>
+      </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section class="coda" id="contact">
       <div class="reveal">
-        <span class="eyebrow">Community</span>
+        <span class="coda-kicker">Community</span>
         <h2>Join in</h2>
+      </div>
+      <div class="reveal">
         <p>Source code: <a href="https://github.com/thecalamityjoe87/LithiumStudio" target="_blank" rel="noopener">github.com/thecalamityjoe87/LithiumStudio</a></p>
         <p>Found a bug or have an idea? Open it on the <a href="https://github.com/thecalamityjoe87/LithiumStudio/issues" target="_blank" rel="noopener">Issues</a> page.</p>
       </div>
@@ -539,6 +598,6 @@
     </div>
   </footer>
 
-  <script src="assets/script.js?v=2"></script>
+  <script src="assets/script.js?v=3"></script>
 </body>
 </html>

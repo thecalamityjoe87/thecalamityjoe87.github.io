@@ -216,28 +216,34 @@
     });
   });
 
-  // --- Screenshots grow as they scroll toward the center of the viewport ---
-  var growEls = Array.prototype.slice.call(document.querySelectorAll('.showcase-media img'));
-  if(growEls.length && !reduceMotion){
-    var growTicking = false;
-    var updateGrow = function(){
-      var vh = window.innerHeight || document.documentElement.clientHeight;
-      growEls.forEach(function(img){
-        var rect = img.getBoundingClientRect();
-        if(rect.bottom < -200 || rect.top > vh + 200) return; // skip far-offscreen work
-        var center = rect.top + rect.height / 2;
-        var progress = Math.min(1, Math.max(0, 1 - Math.abs(center - vh / 2) / (vh / 2)));
-        img.style.setProperty('--grow-scale', (0.9 + 0.1 * progress).toFixed(4));
+  // --- The song's playhead: rides down the ruler at the reading line, counting bars ---
+  // Each part of the page is six bars of a 24-bar song, as in the feature map above.
+  (function(){
+    var song = document.getElementById('song');
+    var head = song && song.querySelector('.ruler-head');
+    var posEl = document.getElementById('song-pos');
+    if(!head || !posEl) return;
+    var parts = Array.prototype.slice.call(song.querySelectorAll('.part'));
+    var BARS_PER_PART = 6, ticking = false, shown = '';
+    function pad(n){ return (n < 10 ? '0' : '') + n; }
+    function update(){
+      ticking = false;
+      var y = head.getBoundingClientRect().top;
+      var now = -1, bars = 0;
+      parts.forEach(function(p, i){
+        var r = p.getBoundingClientRect();
+        if(y >= r.top && y < r.bottom){ now = i; bars = BARS_PER_PART * (i + (y - r.top) / r.height); }
       });
-      growTicking = false;
-    };
-    var onGrowScroll = function(){
-      if(!growTicking){ window.requestAnimationFrame(updateGrow); growTicking = true; }
-    };
-    window.addEventListener('scroll', onGrowScroll, {passive:true});
-    window.addEventListener('resize', onGrowScroll);
-    updateGrow();
-  }
+      if(now < 0) bars = y < parts[0].getBoundingClientRect().top ? 0 : parts.length * BARS_PER_PART - 0.001;
+      var text = pad(Math.floor(bars) + 1) + '.' + (Math.floor((bars % 1) * 4) + 1);
+      if(text !== shown){ posEl.textContent = shown = text; }
+      parts.forEach(function(p, i){ p.classList.toggle('now', i === now); });
+    }
+    function onScroll(){ if(!ticking){ ticking = true; window.requestAnimationFrame(update); } }
+    window.addEventListener('scroll', onScroll, {passive:true});
+    window.addEventListener('resize', onScroll);
+    update();
+  })();
 
   // --- Reveal-on-scroll ---
   var revealEls = document.querySelectorAll('.reveal');

@@ -1,0 +1,189 @@
+/* The page as one song: write, record, shape, finish, read down a ruler with a playhead.
+   Loaded after styles.css. */
+
+.sp section + section{border-top:0}
+
+/* ---------- Hero: words on the left, the app running off the right edge ---------- */
+.s-hero{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:52px;align-items:center;
+  padding:56px 0 84px;
+}
+/* the text column is as wide as the headline; the screenshot gets the rest */
+.s-hero-text{width:min-content}
+.s-hero .badge{margin-bottom:22px}
+.s-hero h1{font-size:3rem;line-height:.95;margin:0 0 22px;text-transform:uppercase;letter-spacing:0.01em}
+.s-hero h1 > *{display:block;white-space:nowrap}
+.s-hero h1 em{font-style:normal;color:var(--accent)}
+.s-hero .lead{margin:0 0 26px;max-width:50ch;font-size:1.12rem}
+.s-hero .lcd{margin:0 0 24px}
+.quick-dl{margin:0;color:var(--soft);font-size:1.02rem;line-height:1.6}
+.quick-dl a{color:var(--accent);font-weight:600;text-decoration:none}
+.quick-dl a:hover{text-decoration:underline}
+.s-hero .platforms{margin-top:10px}
+.s-hero .platforms a{color:var(--soft)}
+/* on wide screens, reaches into the margin, but stays clear of the window edge */
+.s-hero-shot{margin:0 calc(-1 * max(0px, min(110px, (100vw - var(--max-width)) / 2 - 24px))) 0 0}
+
+/* ---------- Intro and the feature map ---------- */
+.s-intro{
+  display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.3fr);gap:48px;align-items:center;
+  padding:64px 0;border-top:1px solid var(--border);
+}
+.s-intro h2,.s-head h2{font-size:2.6rem;line-height:1.02;margin:0 0 14px}
+.s-intro p,.s-head p{margin:0 0 14px;color:var(--muted);font-size:1.08rem;line-height:1.62}
+.s-intro p:last-child,.s-head p:last-child{margin-bottom:0}
+.s-intro p strong{color:var(--text);font-weight:600}
+.s-intro a,.s-head a{color:var(--accent);text-decoration:none;font-weight:600}
+.s-intro a:hover,.s-head a:hover{text-decoration:underline}
+.s-intro .video{max-width:none;margin:0;box-shadow:0 24px 56px rgba(0,0,0,0.5)}
+
+.s-head{max-width:720px;margin:0 0 32px}
+.s-map{padding:24px 0 40px}
+
+/* ---------- The song, down a ruler ---------- */
+.song{position:relative;padding-left:104px;--lane-x:-66px;--lane-w:26px}
+
+/* bar and beat ticks, a bar every 64px */
+.ruler{
+  position:absolute;left:0;top:0;bottom:0;width:30px;border-right:1px solid var(--border-strong);
+  background-image:
+    linear-gradient(180deg, var(--muted) 0 1px, transparent 1px),
+    linear-gradient(180deg, var(--border-strong) 0 1px, transparent 1px);
+  background-size:18px 64px,9px 16px;
+  background-position:right top,right top;
+  background-repeat:repeat-y;
+  opacity:.8;
+}
+/* the playhead rides at the reading line, scrolling with you; the script counts the bars */
+.ruler-head{display:none}
+.js .ruler-head{display:block;position:sticky;top:46vh;height:0;width:76px}
+.ruler-line{
+  position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--accent);
+  box-shadow:0 0 10px rgba(60,196,214,0.6);
+}
+.ruler-line::after{
+  content:"";position:absolute;right:-7px;top:-4px;
+  border:5px solid transparent;border-left:7px solid var(--accent);border-right:0;
+}
+.ruler-pos{
+  position:absolute;left:0;bottom:6px;padding:1px 5px;border-radius:4px;
+  background:var(--lcd);border:1px solid var(--raised);
+  font-size:0.78rem;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.3;
+}
+
+/* each part's section lane, beside the ruler, named like the app's section markers */
+.part{position:relative;padding:72px 0 24px;scroll-margin-top:64px}
+.lane{
+  position:absolute;left:var(--lane-x);width:var(--lane-w);top:0;bottom:10px;border-radius:5px;
+  background:color-mix(in srgb, var(--tc) 12%, transparent);border:1px solid color-mix(in srgb, var(--tc) 45%, transparent);
+  transition:background .3s ease,border-color .3s ease;
+}
+.lane span{
+  position:sticky;top:96px;display:block;padding:12px 0;
+  writing-mode:vertical-rl;transform:rotate(180deg);margin:0 auto;
+  font-family:var(--condensed);font-weight:700;font-size:0.8rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--tc);
+}
+.part.now .lane{background:color-mix(in srgb, var(--tc) 19%, transparent);border-color:var(--tc)}
+
+.part-head{max-width:760px;margin-bottom:48px}
+.part-tag{display:inline-flex;align-items:center;gap:12px;margin-bottom:14px}
+.part-tag b{
+  padding:3px 10px;border-radius:4px;background:var(--tc);color:var(--bg);
+  font-family:var(--condensed);font-weight:700;font-size:0.85rem;letter-spacing:0.16em;text-transform:uppercase;
+}
+.part-tag .mono{font-size:0.85rem;color:var(--muted)}
+.part-head h2{font-size:3rem;line-height:1.02;margin:0 0 14px}
+.part-head p{margin:0;color:var(--muted);font-size:1.1rem;line-height:1.62}
+
+/* a region-like label: a colored edge and a tinted body */
+.tag{
+  display:inline-flex;align-items:center;gap:8px;margin-bottom:10px;padding:2px 10px 2px 0;border-radius:4px;overflow:hidden;
+  background:color-mix(in srgb, var(--tc) 14%, transparent);color:var(--tc);
+  font-family:var(--condensed);font-weight:600;font-size:0.82rem;letter-spacing:0.14em;text-transform:uppercase;
+}
+.tag::before{content:"";align-self:stretch;width:4px;background:var(--tc)}
+
+/* a screenshot and what it does, side by side */
+.take{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px;align-items:center;margin:0 0 72px;scroll-margin-top:90px}
+.take.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+.take.small{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.take.flip .take-shot{order:2}
+.take-shot{margin:0}
+.take-shot img{display:block;width:100%;height:auto}
+.take-text h3,.strip-text h3,.pair h3,.aside h3{font-size:1.9rem;line-height:1.05;margin:0 0 12px}
+.take-text p,.strip-text p,.pair p,.aside p{margin:0 0 12px;color:var(--muted);font-size:1.03rem;line-height:1.62}
+.take-text ul{margin:10px 0 0;padding:0;list-style:none;color:var(--soft);font-size:0.98rem}
+.take-text li{position:relative;padding:5px 0 5px 20px;line-height:1.5}
+.take-text li::before{content:"";position:absolute;left:2px;top:12px;width:7px;height:7px;border-radius:2px;background:var(--tc)}
+
+/* a wide strip of the bottom panel, under its text */
+.strip{margin:0 0 72px;scroll-margin-top:90px}
+.strip-text{max-width:720px;margin-bottom:24px}
+.strip .voice-grid{margin:18px 0 0;max-width:none}
+
+.pair{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin:0 0 72px;
+  padding-top:28px;border-top:1px dashed var(--border-strong);scroll-margin-top:90px;
+}
+.pair h3,.aside h3{font-size:1.5rem}
+.pair p{margin:0}
+
+.aside{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;
+  margin:0 0 72px;padding:4px 0 4px 24px;border-left:3px solid var(--tc);
+}
+.aside p{margin:0;max-width:68ch}
+
+/* ---------- Download ---------- */
+.s-get{padding:80px 0 72px;border-top:1px solid var(--border);scroll-margin-top:40px}
+
+/* ---------- Credits and contact: liner notes ---------- */
+.coda{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:56px;padding:64px 0;border-top:1px solid var(--border)}
+.sp .coda + .coda{border-top:1px solid var(--border)}
+.coda-kicker{
+  display:block;margin-bottom:10px;
+  font-family:var(--condensed);font-weight:600;font-size:0.9rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);
+}
+.coda h2{font-size:2.4rem;line-height:1.05;margin:0 0 12px}
+.coda p{color:var(--muted);line-height:1.62;margin:0 0 10px}
+.coda a{color:var(--accent);text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.coda a:hover{text-decoration:underline}
+.liner{columns:2;column-gap:36px;list-style:none;margin:0;padding:0}
+.liner li{
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;break-inside:avoid;
+  padding:7px 0;border-bottom:1px solid var(--border);
+}
+.liner a{color:var(--text);font-weight:600}
+.liner span{font-family:var(--mono);font-size:0.76rem;color:var(--muted);text-align:right}
+.coda .credits-note{text-align:left;margin:22px 0 0;max-width:none}
+#contact.coda{padding-bottom:84px}
+
+@media (max-width:1000px){
+  .s-hero h1{font-size:2.7rem}
+}
+@media (max-width:900px){
+  .s-hero{grid-template-columns:1fr;gap:40px;padding:40px 0 60px}
+  .s-hero-text{width:auto}
+  .s-hero h1{font-size:3.6rem}
+  .s-intro{grid-template-columns:1fr;gap:28px}
+  .take,.take.flip,.take.small,.aside,.coda{grid-template-columns:1fr;gap:24px}
+  .take.flip .take-shot{order:0}
+  .aside .btn{justify-self:start}
+  .pair{grid-template-columns:1fr;gap:28px}
+  .song{padding-left:60px;--lane-x:-40px;--lane-w:22px}
+  .ruler{width:14px;background-size:10px 64px,5px 16px}
+  .js .ruler-head{width:48px}
+  .ruler-pos{display:none}
+  .part-head h2{font-size:2.3rem}
+}
+@media (max-width:640px){
+  .s-hero h1{font-size:min(2.6rem, calc((100vw - 32px) / 9.3))}
+  .s-intro h2,.s-head h2,.coda h2{font-size:2.1rem}
+  .song{padding-left:34px;--lane-x:-28px;--lane-w:16px}
+  .ruler{width:6px;background-size:6px 64px,3px 16px}
+  .js .ruler-head{width:28px}
+  .lane span{font-size:0.68rem;letter-spacing:0.14em}
+  .part-head h2{font-size:2rem}
+  .take-text h3,.strip-text h3{font-size:1.6rem}
+  .liner{columns:1}
+}
