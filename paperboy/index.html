@@ -3,328 +3,211 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Paperboy — native GTK news app. This is the project landing page.">
+  <meta name="description" content="Paperboy is a free, open-source news app for the Linux desktop. Read major outlets, your own RSS feeds and local news, follow your teams' scores, subscribe to podcasts and read your own magazines. Download the AppImage.">
+  <meta name="theme-color" content="#0063d6">
+  <meta property="og:title" content="Paperboy">
+  <meta property="og:description" content="A free, open-source news app for the Linux desktop. Read major outlets, your RSS feeds and local news, follow your teams, and subscribe to podcasts.">
+  <meta property="og:image" content="https://thecalamityjoe87.github.io/paperboy/assets/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Paperboy</title>
-  <link rel="icon" type="image/png" href="assets/paperboy.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
   <link rel="apple-touch-icon" href="assets/paperboy.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css?v=3">
 </head>
-<body>
+<body id="top">
+  <a class="skip" href="#home">Skip to content</a>
+
   <header class="site-header">
     <div class="wrap">
-      <div class="brand">
-        <img src="assets/paperboy.png" alt="" width="32" height="32" style="border-radius:8px" onerror="this.style.display='none'">
-        Paperboy
-      </div>
-      <nav class="top-nav">
-        <div class="nav-pill">
-          <a href="#features">Features</a>
-          <a href="#screenshots">Screenshots</a>
-          <a href="#download">Download</a>
+      <a class="brand" href="#top" aria-label="Paperboy, back to top"><img src="assets/logo.webp" alt="" width="700" height="219"></a>
+      <nav class="top-nav" aria-label="Main">
+        <div class="nav-group">
+          <a class="nav-section" href="#front-page">Front page</a>
+          <a class="nav-section" href="#local">Local</a>
+          <a class="nav-section" href="#reading">Reading</a>
+          <a class="nav-section" href="#sports">Sports</a>
+          <a class="nav-section" href="#podcasts">Podcasts</a>
+          <a class="nav-section" href="#magazines">Magazines</a>
         </div>
-        <a class="icon-link" href="https://github.com/thecalamityjoe87/paperboy" target="_blank" aria-label="GitHub repository">
-          <svg viewBox="0 0 16 16" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-        </a>
+        <a class="nav-get" href="#download">Download</a>
       </nav>
     </div>
   </header>
 
-  <main class="wrap content" id="home">
+  <main id="home">
     <section class="hero">
-      <span class="badge hero-in" style="--hero-delay:0s">🚧 Alpha — active development</span>
-      <img class="hero-banner hero-in" style="--hero-delay:.1s" src="assets/banner.png" alt="Paperboy" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/thecalamityjoe87/paperboy/main/data/icons/paperboy-banner.png'" />
-      <h1 class="sr-only">Paperboy</h1>
-      <p class="lead hero-in" style="--hero-delay:.2s">A beautiful native news reader for the Linux desktop, built with GTK4 and Libadwaita. Curated sources, custom feeds, live sports with video highlights, podcasts, magazines, and local news with weather — all in one clean, distraction-free app.</p>
-      <p class="actions hero-in" style="--hero-delay:.3s">
-        <a class="btn primary" href="https://github.com/thecalamityjoe87/paperboy/releases" target="_blank">Download Paperboy</a>
-        <a class="btn ghost" href="https://github.com/thecalamityjoe87/paperboy#readme" target="_blank">Read the README</a>
-      </p>
-    </section>
-
-    <section id="features">
-      <div class="section-head reveal">
-        <span class="eyebrow">Features</span>
-        <h2>Everything you need to stay informed</h2>
-        <p>Paperboy pulls your news together in one native, GNOME-friendly app — no browser tabs required.</p>
-      </div>
-      <ul class="feature-grid">
-        <li class="feature-card reveal">
-          <span class="ficon">📰</span>
-          <h3>Curated sources</h3>
-          <p>Ready to go out of the box with The Guardian, BBC, FOX News, NPR, PBS, ABC News, Bloomberg, the NYT, and the WSJ.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">⚡</span>
-          <h3>Powered by PaperboyAPI</h3>
-          <p>Fetches articles from multiple sources and categories seamlessly, in the background.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">⭐</span>
-          <h3>Follow any source</h3>
-          <p>Discover and follow additional sources you find through the API as you browse.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">📡</span>
-          <h3>RSS feed support</h3>
-          <p>Add any RSS feed to follow your favorite websites and blogs alongside the news.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">🛠️</span>
-          <h3>Customizable feeds</h3>
-          <p>Mix and match sources and categories to build a news stream that's entirely yours.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">📖</span>
-          <h3>In-app reading</h3>
-          <p>Read full articles without leaving the app, with a built-in ad blocker for a cleaner experience.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">🌍</span>
-          <h3>Local news</h3>
-          <p>Uses your location, via GeoClue, to surface news for your area — with current local weather right at the top.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">🏆</span>
-          <h3>Live sports scores</h3>
-          <p>Track live and recent game scores from a dedicated sports view, and watch game highlights in-app.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">🎬</span>
-          <h3>Embedded video</h3>
-          <p>Play news clips and video stories right inside the app, without opening a browser.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">📚</span>
-          <h3>Magazine rack</h3>
-          <p>Build a rack of digital magazines and flip through them in a built-in reader with single and two-page spreads.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">🎙️</span>
-          <h3>Podcasts</h3>
-          <p>Discover and subscribe to podcasts, with built-in playback, a persistent mini-player, and played/new episode tracking.</p>
-        </li>
-        <li class="feature-card reveal">
-          <span class="ficon">🔗</span>
-          <h3>Share articles</h3>
-          <p>Quickly share the articles you find to other apps.</p>
-        </li>
-      </ul>
-      <p class="note reveal"><strong>Note:</strong> Paperboy is in active development (alpha). Expect changes and occasional breakage.</p>
-    </section>
-
-    <section id="screenshots">
-      <div class="section-head reveal">
-        <span class="eyebrow">Screenshots</span>
-        <h2>A closer look</h2>
-        <p>Click any screenshot to view it full size.</p>
-      </div>
-
-      <div class="showcase">
-        <!-- Hero feature: the main feed, given the full stage -->
-        <div class="showcase-feature reveal">
-          <div class="showcase-text">
-            <span class="eyebrow">Front page</span>
-            <h3>All your news, one clean feed</h3>
-            <p>Every source you follow, sorted into a single distraction-free timeline — top stories, categories, and your personal feed, all a click away in the sidebar.</p>
-          </div>
-          <div class="showcase-media screen-card"><img src="assets/screenshot.png" alt="Paperboy front page feed" loading="lazy" data-full="assets/screenshot.png"/></div>
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>The news, delivered to your Linux desktop.</h1>
+          <p class="lead">Paperboy is a free news app that puts the big outlets, your own RSS feeds and your local headlines on one front page. You can also follow your teams' scores, subscribe to podcasts and read your own magazines.</p>
+          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.14.2a/paperboy-0.14.2a-x86_64.AppImage">Download the AppImage</a>
+          <p class="edition"><b>v0.14.2a</b> Current release</p>
+          <p class="hero-small">8.3 MB, for 64-bit PCs (x86_64). <a href="#download">What you need to run it</a></p>
         </div>
-
-        <!-- My Feed: image left, text right -->
-        <div class="showcase-row reveal">
-          <div class="showcase-media screen-card"><img src="assets/screenshot21.png" alt="My Feed with featured stories, weather, and podcasts" loading="lazy" data-full="assets/screenshot21.png"/></div>
-          <div class="showcase-text">
-            <span class="eyebrow">My Feed</span>
-            <h3>Your news, your way</h3>
-            <p>Build a personal feed from just the sources and topics you care about, then add the extras you check every day — market and sports cards, your podcasts, your magazines, and the local weather.</p>
-          </div>
-        </div>
-
-        <!-- Local news: text left, image right -->
-        <div class="showcase-row reverse reveal">
-          <div class="showcase-media screen-card"><img src="assets/screenshot15.png" alt="Local New York news with current weather" loading="lazy" data-full="assets/screenshot15.png"/></div>
-          <div class="showcase-text">
-            <span class="eyebrow">Local news &amp; weather</span>
-            <h3>What's happening where you are</h3>
-            <p>Pick any city, or let Paperboy find you, for a front page of local stories — topped with the current conditions and today's high and low.</p>
-          </div>
-        </div>
-
-        <!-- Single alternating row for a change of rhythm -->
-        <div class="showcase-row reveal">
-          <div class="showcase-media screen-card"><img src="assets/screenshot9.png" alt="In-app article reading with ad blocker" loading="lazy" data-full="assets/screenshot9.png"/></div>
-          <div class="showcase-text">
-            <span class="eyebrow">In-app reading</span>
-            <h3>Read the story, not the ads</h3>
-            <p>Open any article right inside Paperboy with a built-in ad blocker, so you get a fast, clean reading experience without ever leaving the app.</p>
-          </div>
-        </div>
-
-        <!-- Paired grid: magazine rack, then the reader -->
-        <div class="showcase-pair-head reveal">
-          <span class="eyebrow">Magazine rack</span>
-          <h3>A newsstand on your desktop</h3>
-          <p>Add magazines to your rack, organize them how you like, and read them cover to cover without leaving Paperboy.</p>
-        </div>
-        <div class="showcase-pair reveal">
-          <div class="pair-item">
-            <div class="showcase-media screen-card"><img src="assets/screenshot16.png" alt="Magazine rack showing magazine covers" loading="lazy" data-full="assets/screenshot16.png"/></div>
-            <p class="pair-caption">Browse your collection at a glance, cover by cover.</p>
-          </div>
-          <div class="pair-item">
-            <div class="showcase-media screen-card"><img src="assets/screenshot17.png" alt="Reading a magazine as a two-page spread" loading="lazy" data-full="assets/screenshot17.png"/></div>
-            <p class="pair-caption">Flip through two-page spreads or single pages, with thumbnails and zoom.</p>
-          </div>
-        </div>
-
-        <!-- Hero feature: embedded video -->
-        <div class="showcase-feature reveal">
-          <div class="showcase-text">
-            <span class="eyebrow">Embedded video</span>
-            <h3>Watch the story, too</h3>
-            <p>Articles with video play right inside Paperboy, so you never have to leave the app.</p>
-          </div>
-          <div class="showcase-media screen-card"><img src="assets/screenshot19.png" alt="News video playing inside an article" loading="lazy" data-full="assets/screenshot19.png"/></div>
-        </div>
-
-        <!-- Paired grid: pick your teams, then see their scores -->
-        <div class="showcase-pair-head reveal">
-          <span class="eyebrow">Live sports</span>
-          <h3>Pick your teams, watch the scores roll in</h3>
-          <p>Choose your favorite teams across the NFL, NBA, MLB, and more — Paperboy remembers them and builds your own "My Teams" lineup.</p>
-        </div>
-        <div class="showcase-pair reveal">
-          <div class="pair-item">
-            <div class="showcase-media screen-card"><img src="assets/screenshot7.png" alt="Choosing favorite teams for live sports score cards" loading="lazy" data-full="assets/screenshot7.png"/></div>
-            <p class="pair-caption">Turn on the teams you follow, league by league.</p>
-          </div>
-          <div class="pair-item">
-            <div class="showcase-media screen-card"><img src="assets/screenshot6.png" alt="Live sports score cards for your favorite teams" loading="lazy" data-full="assets/screenshot6.png"/></div>
-            <p class="pair-caption">Every team gets its own row of live and upcoming score cards.</p>
-          </div>
-        </div>
-
-        <!-- Sports highlights: text left, image right -->
-        <div class="showcase-row reverse reveal">
-          <div class="showcase-media screen-card"><img src="assets/screenshot18.png" alt="Sports video highlight playing in Paperboy" loading="lazy" data-full="assets/screenshot18.png"/></div>
-          <div class="showcase-text">
-            <span class="eyebrow">Highlights</span>
-            <h3>Missed the game? Catch the highlights</h3>
-            <p>Watch highlights from the leagues and teams you follow.</p>
-          </div>
-        </div>
-
-        <!-- Hero feature: podcasts -->
-        <div class="showcase-feature reveal">
-          <div class="showcase-text">
-            <span class="eyebrow">Podcasts</span>
-            <h3>Podcasts, built right in</h3>
-            <p>Discover and subscribe to shows, then keep listening with a persistent mini-player that tracks what's new and what you've already heard.</p>
-          </div>
-          <div class="showcase-media screen-card"><img src="assets/screenshot11.png" alt="Finding podcasts by category" loading="lazy" data-full="assets/screenshot11.png"/></div>
-        </div>
-
-        <!-- Paired grid: make Paperboy yours -->
-        <div class="showcase-pair-head reveal">
-          <span class="eyebrow">Make it yours</span>
-          <h3>Personalize sources, and keep your own notes</h3>
-          <p>Start curated, bring your own RSS feeds, and hold onto your own take on any story you read.</p>
-        </div>
-        <div class="showcase-pair reveal">
-          <div class="pair-item">
-            <div class="showcase-media screen-card"><img src="assets/screenshot2.png" alt="Choosing curated news sources" loading="lazy" data-full="assets/screenshot2.png"/></div>
-            <p class="pair-caption">Start with curated outlets like The Guardian, BBC, and NPR, or add any RSS feed.</p>
-          </div>
-          <div class="pair-item">
-            <div class="showcase-media screen-card"><img src="assets/screenshot14.png" alt="Writing a note on an article" loading="lazy" data-full="assets/screenshot14.png"/></div>
-            <p class="pair-caption">Jot a formatted note on any article — bold, lists, highlights, and more.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="more-screens reveal">
-        <p class="more-label">More screens</p>
-
-        <div class="carousel">
-          <button class="carousel-btn prev" type="button" aria-label="Scroll left">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-          </button>
-
-          <div class="carousel-track">
-            <div class="screen-card thumb"><img src="assets/screenshot20.png" alt="Reading history" loading="lazy" data-full="assets/screenshot20.png"/></div>
-            <div class="screen-card thumb"><img src="assets/screenshot1.png" alt="Paperboy screenshot" loading="lazy" data-full="assets/screenshot1.png"/></div>
-            <div class="screen-card thumb"><img src="assets/screenshot3.png" alt="Paperboy screenshot" loading="lazy" data-full="assets/screenshot3.png"/></div>
-            <div class="screen-card thumb"><img src="assets/screenshot4.png" alt="Paperboy screenshot" loading="lazy" data-full="assets/screenshot4.png"/></div>
-            <div class="screen-card thumb"><img src="assets/screenshot5.png" alt="Paperboy screenshot" loading="lazy" data-full="assets/screenshot5.png"/></div>
-            <div class="screen-card thumb"><img src="assets/screenshot8.png" alt="Paperboy screenshot" loading="lazy" data-full="assets/screenshot8.png"/></div>
-            <div class="screen-card thumb"><img src="assets/screenshot10.png" alt="Paperboy screenshot" loading="lazy" data-full="assets/screenshot10.png"/></div>
-            <div class="screen-card thumb"><img src="assets/screenshot13.png" alt="Paperboy screenshot" loading="lazy" data-full="assets/screenshot13.png"/></div>
-            <div class="screen-card thumb"><img src="assets/screenshot12.png" alt="Paperboy screenshot" loading="lazy" data-full="assets/screenshot12.png"/></div>
-          </div>
-
-          <button class="carousel-btn next" type="button" aria-label="Scroll right">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-          </button>
-        </div>
-
-        <div class="carousel-dots" role="tablist" aria-label="Screenshot pages"></div>
+        <figure class="hero-shot shot"><img src="assets/front-page.webp" width="1477" height="925" alt="Paperboy's Front Page, with a featured story and trending stories beside a sidebar of categories"></figure>
       </div>
     </section>
 
-    <section id="download">
-      <div class="section-head reveal">
-        <span class="eyebrow">Download</span>
-        <h2>Get Paperboy</h2>
-        <p>Choose the install method that works best for you.</p>
+    <section class="sources" aria-label="Built-in sources">
+      <div class="wrap">
+        <p><b>Built in:</b> The Guardian, BBC, NPR, PBS, ABC News, Fox News, Bloomberg, The New York Times and The Wall Street Journal. <span>Add any other site that has an RSS feed.</span></p>
       </div>
-      <div class="download-grid">
-        <div class="download-item primary reveal">
-          <span class="download-badge">Recommended</span>
-          <a href="https://github.com/thecalamityjoe87/paperboy/releases" target="_blank" aria-label="Download AppImage">
-            <div class="download-icon"><img src="assets/appimage.png" alt="AppImage logo"/></div>
-            <div class="download-label">AppImage</div>
-            <p class="download-desc">Universal Linux package — download and run, no installation needed.</p>
-            <span class="download-cta">Download<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l5 5 5-5M8 1v13"/></svg></span>
-          </a>
+    </section>
+
+    <section class="section wrap" id="front-page">
+      <div class="beside">
+        <div class="text">
+          <h2>Front page</h2>
+          <p>The Front Page leads with the day's featured stories, then what's trending, then a row for each category.</p>
+          <p>My Feed is the one you put together yourself. Choose the sources and categories it draws from, then add rows for your teams, the markets, your podcasts and your magazines.</p>
         </div>
-        <div class="download-item reveal">
-          <a href="https://launchpad.net/ubuntu/+source/paperboy" target="_blank" aria-label="View Debian package on Launchpad">
-            <div class="download-icon"><img src="assets/debian.png" alt="Debian package"/></div>
-            <div class="download-label">Debian (.deb)</div>
-            <p class="download-desc">Packaged for Ubuntu and hosted on Launchpad.</p>
-            <span class="download-cta">View on Launchpad<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg></span>
-          </a>
+        <figure class="shot"><img src="assets/my-feed.webp" width="1160" height="726" alt="My Feed, with a featured sports story, the local weather and a row of podcasts" loading="lazy"></figure>
+      </div>
+      <dl class="columns">
+        <div><dt>Categories</dt><dd>Ten of them, from World News to Lifestyle. Turn off the ones you don't read and drag the rest into order.</dd></div>
+        <div><dt>RSS feeds</dt><dd>Follow a site straight from one of its articles, or bring your whole list from another reader as OPML.</dd></div>
+        <div><dt>Search</dt><dd>Looks through every article Paperboy has cached, and forgives typos.</dd></div>
+        <div><dt>Saved and History</dt><dd>Keep a story for later, or find the one you read on Tuesday.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section wrap" id="local">
+      <div class="beside flip">
+        <figure class="shot"><img src="assets/local.webp" width="850" height="540" alt="Local news for New York, with the current temperature, the day's high and low, and a featured story" loading="lazy"></figure>
+        <div class="text">
+          <h2>Local</h2>
+          <p>Follow up to five cities. Each gets its own page in the sidebar, with the current weather at the top.</p>
+          <p>Outside the US, pick your country and the Front Page, Trending and national news switch to it. There are 87 country and language editions to choose from.</p>
         </div>
-        <div class="download-item reveal">
-          <a href="https://github.com/thecalamityjoe87/paperboy?tab=readme-ov-file#building" target="_blank" aria-label="Build it">
-            <div class="download-icon"><img src="assets/compile.png" alt="Build it yourself"/></div>
-            <div class="download-label">Compile for yourself</div>
-            <p class="download-desc">Build from source with Meson, Ninja, and Vala.</p>
-            <span class="download-cta">View instructions<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg></span>
-          </a>
+      </div>
+      <div class="languages">
+        <h3>Paperboy speaks your language, too</h3>
+        <p><span lang="en">English</span> <span lang="ar" dir="rtl">العربية</span> <span lang="de">Deutsch</span> <span lang="es">Español</span> <span lang="fr">Français</span> <span lang="he" dir="rtl">עברית</span> <span lang="id">Bahasa Indonesia</span> <span lang="it">Italiano</span> <span lang="ja">日本語</span> <span lang="ko">한국어</span> <span lang="nl">Nederlands</span> <span lang="pl">Polski</span> <span lang="pt">Português</span> <span lang="pt-BR">Português do Brasil</span> <span lang="ru">Русский</span> <span lang="tr">Türkçe</span> <span lang="uk">Українська</span> <span lang="vi">Tiếng Việt</span> <span lang="zh-CN">简体中文</span> <span lang="zh-TW">繁體中文（台灣）</span> <span lang="zh-HK">繁體中文（香港）</span></p>
+      </div>
+    </section>
+
+    <section class="band pale" id="reading">
+      <div class="wrap">
+        <div class="heading">
+          <h2>Reading</h2>
+          <p>Articles open inside Paperboy in a plain reader view, where you set the text size, font and colors. Open the original page instead and the built-in ad blocker cleans it up.</p>
+        </div>
+        <figure class="shot"><img src="assets/reader.webp" width="1160" height="712" alt="An article from The Verge open in reader view" loading="lazy"></figure>
+        <div class="clippings">
+          <figure>
+            <div class="shot"><img src="assets/video.webp" width="793" height="466" alt="A news video playing over the article it belongs to" loading="lazy"></div>
+            <figcaption><b>Video</b> If a story leads with a video, it plays right there, whether it's from YouTube, Vimeo or the publisher's own player.</figcaption>
+          </figure>
+          <figure>
+            <div class="shot"><img src="assets/notes.webp" width="570" height="312" alt="Writing a note, with the article's opening lines quoted above it" loading="lazy"></div>
+            <figcaption><b>Notes</b> Attach a formatted note to any article. They're all collected on a Notes page.</figcaption>
+          </figure>
+          <div class="also">
+            <p><b>Comments</b> Read the discussion in a side pane, on sites that use Disqus, Coral, OpenWeb or Viafoura, and on Hacker News.</p>
+            <p><b>Look it up</b> Right-click a word for its definition, or a phrase to search for it.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="contact">
-      <div class="reveal">
-        <span class="eyebrow">Community</span>
-        <h2>Project Repository</h2>
-        <p>Project repository: <a href="https://github.com/thecalamityjoe87/paperboy" target="_blank">github.com/thecalamityjoe87/paperboy</a></p>
-        <p>Open issues or feature requests on the project's <a href="https://github.com/thecalamityjoe87/paperboy/issues" target="_blank">Issues</a> page.</p>
+    <section class="section wrap" id="sports">
+      <div class="heading">
+        <h2>Sports</h2>
+        <p>Pick your leagues and teams, and their scores sit at the top of the Sports page. A Live badge shows in the sidebar while a game is on.</p>
+      </div>
+      <div class="sports-shots">
+        <figure class="shot"><img src="assets/scores.webp" width="846" height="574" alt="League buttons for the UFC, MLS, NFL, NBA and more, above score cards for the UFC and the Dallas Cowboys" loading="lazy"></figure>
+        <div>
+          <figure class="shot"><img src="assets/highlights.webp" width="793" height="466" alt="A football highlight playing in Paperboy" loading="lazy"></figure>
+          <p>Missed it? Video highlights from ESPN play in the app.</p>
+          <p>Football, basketball, baseball, hockey, soccer, rugby, MMA, tennis, golf and racing are all covered.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="podcasts">
+      <div class="beside">
+        <div class="text">
+          <h2>Podcasts</h2>
+          <p>Find a show, subscribe, and press play. Episodes remember where you stopped, and the player stays with you while you read.</p>
+          <p>My Library keeps your shows together and lines up what to hear next. Your desktop's own media controls work as well.</p>
+        </div>
+        <figure class="shot"><img src="assets/podcasts.webp" width="1160" height="712" alt="Find Podcasts, with a show's episode list open along the bottom" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="band navy" id="magazines">
+      <div class="wrap">
+        <div class="heading">
+          <h2>Magazines</h2>
+          <p>Bring your PDF magazines and the Magazine Rack gives them a shelf. Sort them into categories, then read a page at a time or as two-page spreads.</p>
+        </div>
+        <div class="magazine-shots">
+          <figure class="shot"><img src="assets/rack.webp" width="840" height="504" alt="The Magazine Rack, showing two rows of magazine covers" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/magazine.webp" width="1160" height="726" alt="A magazine open as a two-page spread, with page thumbnails down the side" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="new">
+      <div class="heading"><h2>New in 0.14</h2></div>
+      <dl class="releases">
+        <div>
+          <dt>0.14.2a <time datetime="2026-10-07">October 7, 2026</time></dt>
+          <dd>Atom and older RSS 1.0 feeds open and display properly, large pictures stay sharp, and several bugs in "Recommended for you" are fixed.</dd>
+        </div>
+        <div>
+          <dt>0.14.1a <time datetime="2026-10-06">October 6, 2026</time></dt>
+          <dd>My Library for podcasts, recommendations from the first article you read, and definitions in reader view.</dd>
+        </div>
+        <div>
+          <dt>0.14.0a <time datetime="2026-10-05">October 5, 2026</time></dt>
+          <dd>News for your own country, 20 translations, and score cards for tennis, golf, racing and PFL.</dd>
+        </div>
+      </dl>
+      <p class="more"><a href="https://github.com/thecalamityjoe87/paperboy/releases" target="_blank" rel="noopener">All release notes</a></p>
+    </section>
+
+    <section class="band yellow" id="download">
+      <div class="wrap">
+        <div class="get">
+          <h2>Get Paperboy</h2>
+          <p class="get-intro">It's one file, an AppImage, with nothing to install. Download it, make it runnable and open it.</p>
+          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.14.2a/paperboy-0.14.2a-x86_64.AppImage">Download v0.14.2a</a>
+          <p class="file">paperboy-0.14.2a-x86_64.AppImage<br>8.3 MB, <a href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.14.2a/paperboy-0.14.2a-x86_64.AppImage.sha256">SHA-256 checksum</a></p>
+          <p class="alpha"><b>Paperboy is alpha software.</b> It works, but expect rough edges. If you hit one, <a href="https://github.com/thecalamityjoe87/paperboy/issues" target="_blank" rel="noopener">open an issue</a>.</p>
+        </div>
+        <div class="run">
+          <h3>Run it</h3>
+          <p>In your file manager, open the file's Properties, allow it to run as a program, then double-click it. Or in a terminal:</p>
+          <pre tabindex="0"><code>chmod +x paperboy-0.14.2a-x86_64.AppImage
+./paperboy-0.14.2a-x86_64.AppImage</code></pre>
+          <h3>What you need</h3>
+          <p>The download is small because it uses the libraries already on your system:</p>
+          <ul>
+            <li>A 64-bit PC (x86_64)</li>
+            <li>GTK4 and libadwaita 1.6 or newer, which arrived with GNOME 47. Ubuntu 24.04 is too old.</li>
+            <li>WebKitGTK 6.0, libgee, GeoClue and Poppler's GLib library</li>
+            <li>GStreamer with its "bad" libraries, plus the "good" plugins to play podcasts</li>
+            <li>FUSE 2 (<code>libfuse2</code>), which the AppImage needs to start</li>
+          </ul>
+          <p>On something else? <a href="https://github.com/thecalamityjoe87/paperboy#build-dependencies" target="_blank" rel="noopener">Build it from source</a>, with package lists for Debian, Ubuntu, Fedora, Arch and openSUSE.</p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <small>© <span id="year"></span> Paperboy</small>
+      <p>© <span id="year">2026</span> Isaac Joseph. Free software under the GNU GPL v3.</p>
+      <p><a href="https://github.com/thecalamityjoe87/paperboy" target="_blank" rel="noopener">Source code</a> <a href="https://github.com/thecalamityjoe87/paperboy/issues" target="_blank" rel="noopener">Issues</a> <a href="https://github.com/thecalamityjoe87/paperboy/releases" target="_blank" rel="noopener">Releases</a></p>
     </div>
   </footer>
 
-  <script src="assets/script.js"></script>
+  <script src="assets/script.js?v=2"></script>
 </body>
 </html>
