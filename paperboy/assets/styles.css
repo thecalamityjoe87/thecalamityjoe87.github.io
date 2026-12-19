@@ -68,15 +68,13 @@ a:hover{text-decoration-thickness:2px}
 
 /* ---------- Hero: the box ---------- */
 .hero{background:var(--blue);color:#fff;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.28fr);gap:56px;align-items:center;padding-top:calc(var(--header) + 72px);padding-bottom:80px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:52px;align-items:center;padding-top:calc(var(--header) + 72px);padding-bottom:80px}
 .hero h1{color:#fff;font-size:clamp(2.7rem,4.9vw,4.4rem);line-height:.98;margin-bottom:.42em}
 .lead{font-size:1.2rem;line-height:1.55;margin-bottom:1.6em;max-width:34em}
 .hero .edition{margin:22px 0 4px}
 .hero .edition b{color:#fff;font-weight:800;margin-right:.35em}
 .hero-small{margin:0}
 .hero a:not(.btn){color:#fff}
-/* runs on past the text column's grid toward the window edge */
-.hero-shot{margin-right:calc(-1 * max(8px, (100vw - 1240px) / 2 + 8px))}
 .hero-shot img{box-shadow:0 24px 60px rgba(4,20,48,.42)}
 
 .sources{background:var(--navy);color:#fff}
@@ -169,7 +167,6 @@ code{font-family:ui-monospace,"Adwaita Mono","DejaVu Sans Mono",Menlo,monospace;
   .nav-group{display:none}
   .hero .wrap,.beside,.beside.flip,.yellow .wrap{grid-template-columns:minmax(0,1fr);gap:44px}
   .hero .wrap{padding-top:calc(var(--header) + 56px);padding-bottom:64px}
-  .hero-shot{margin-right:0}
   .beside.flip .text{order:-1}
   .columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 0}
   .columns > div:nth-child(odd){padding-left:0;border-left:0}
