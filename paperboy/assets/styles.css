@@ -119,6 +119,11 @@ a:hover{text-decoration-thickness:2px}
 .sports-shots p{margin:18px 0 0}
 #sports{padding-bottom:104px}
 
+/* column widths follow the shots' proportions, so both come out the same height */
+.notification-shots{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1.46fr);gap:32px;align-items:start}
+.notification-shots figcaption{margin-top:16px}
+.notification-shots b{display:block;font-size:1.15rem;font-weight:800}
+
 .navy{background:var(--navy);color:#dce7f5}
 .navy h2{color:#fff}
 .navy .shot img{box-shadow:0 18px 44px rgba(0,0,0,.4)}
@@ -189,7 +194,7 @@ code{font-family:ui-monospace,"Adwaita Mono","DejaVu Sans Mono",Menlo,monospace;
   .section + .section::before{margin-bottom:40px}
   #sports{padding-bottom:68px}
   .lead{font-size:1.1rem}
-  .columns,.clippings,.sports-shots,.magazine-shots,.releases > div{grid-template-columns:minmax(0,1fr)}
+  .columns,.clippings,.sports-shots,.notification-shots,.magazine-shots,.releases > div{grid-template-columns:minmax(0,1fr)}
   .columns{gap:22px}
   .columns > div{padding:0;border-left:0}
   .releases > div{gap:8px}
