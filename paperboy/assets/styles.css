@@ -103,6 +103,10 @@ a:hover{text-decoration-thickness:2px}
 .columns dt{font-size:1.15rem;font-weight:800;margin-bottom:4px}
 .columns dd{color:var(--soft);font-size:1rem}
 
+.api{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:64px;align-items:center;margin-top:64px;padding-top:48px;border-top:1px solid var(--rule)}
+.api h3{margin-bottom:10px}
+.api p{margin:0;text-wrap:pretty}
+
 .languages{margin-top:64px;padding-top:28px;border-top:1px solid var(--rule)}
 .languages h3{margin-bottom:14px}
 .languages p{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0;font-size:1.18rem;font-weight:500;color:var(--soft)}
@@ -196,6 +200,7 @@ code{font-family:ui-monospace,"Adwaita Mono","DejaVu Sans Mono",Menlo,monospace;
   .lead{font-size:1.1rem}
   .columns,.clippings,.sports-shots,.notification-shots,.magazine-shots,.releases > div{grid-template-columns:minmax(0,1fr)}
   .columns{gap:22px}
+  .api{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:36px}
   .columns > div{padding:0;border-left:0}
   .releases > div{gap:8px}
   .languages p{font-size:1.05rem;gap:4px 18px}
