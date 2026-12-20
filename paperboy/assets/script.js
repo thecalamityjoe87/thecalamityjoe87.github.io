@@ -16,6 +16,65 @@
     Object.keys(links).forEach(function(id){ var s = document.getElementById(id); if(s) obs.observe(s); });
   }
 
+  // --- Version, download links and release list come from GitHub ---
+  // On any failure the page keeps what's written in index.html.
+  if(window.fetch) fetch('https://api.github.com/repos/thecalamityjoe87/paperboy/releases?per_page=20')
+    .then(function(res){ if(!res.ok) throw new Error('GitHub answered ' + res.status); return res.json(); })
+    .then(showReleases)
+    .catch(function(err){ console.warn('Could not load the latest release:', err); });
+
+  function findAsset(release, ending){
+    return release.assets.filter(function(a){ return a.name.slice(-ending.length) === ending; })[0];
+  }
+
+  // "v0.15.2a" -> "0.15"
+  function seriesOf(release){ return release.tag_name.replace(/^v/, '').split('.').slice(0, 2).join('.'); }
+
+  // The opening paragraph of the release notes, without its Markdown
+  function summaryOf(release){
+    var text = (release.body || '').split(/\r?\n\s*\r?\n/).filter(function(block){
+      return block.trim() && !/^\s*(#|[-*+]\s|\*\*[^*]+\*\*\s*$)/.test(block);
+    })[0] || release.name || '';
+    return text.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*|`/g, '').replace(/\s+/g, ' ').trim();
+  }
+
+  function showReleases(releases){
+    // a release without its AppImage is still being uploaded
+    releases = releases.filter(function(r){ return !r.draft && !r.prerelease && findAsset(r, '.AppImage'); });
+    var latest = releases[0];
+    if(!latest) return;
+
+    var app = findAsset(latest, '.AppImage');
+    var checksum = findAsset(latest, '.AppImage.sha256');
+    var text = {
+      tag: latest.tag_name,
+      series: seriesOf(latest),
+      file: app.name,
+      size: (app.size / 1e6).toFixed(1) + ' MB'
+    };
+    var urls = {
+      download: app.browser_download_url,
+      checksum: checksum ? checksum.browser_download_url : latest.html_url
+    };
+    document.querySelectorAll('[data-release]').forEach(function(el){ el.textContent = text[el.dataset.release]; });
+    document.querySelectorAll('[data-release-link]').forEach(function(el){ el.href = urls[el.dataset.releaseLink]; });
+
+    // every release in the current series, newest first
+    var list = document.querySelector('.releases');
+    list.textContent = '';
+    releases.filter(function(r){ return seriesOf(r) === text.series; }).forEach(function(r){
+      var row = document.createElement('div');
+      var dt = document.createElement('dt'), dd = document.createElement('dd'), time = document.createElement('time');
+      time.dateTime = r.published_at;
+      time.textContent = new Date(r.published_at).toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'});
+      dt.textContent = r.tag_name.replace(/^v/, '') + ' ';
+      dt.appendChild(time);
+      dd.textContent = summaryOf(r);
+      row.appendChild(dt); row.appendChild(dd);
+      list.appendChild(row);
+    });
+  }
+
   // --- Click a screenshot to see it full size ---
   if(!window.HTMLDialogElement) return;
   var box = document.createElement('dialog'); box.className = 'lightbox'; box.setAttribute('aria-label', 'Screenshot');

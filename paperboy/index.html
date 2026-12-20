@@ -38,15 +38,17 @@
     </div>
   </header>
 
+  <!-- Anything marked data-release is filled in from the latest GitHub release by script.js.
+       What's written here shows only until that loads, or if GitHub can't be reached. -->
   <main id="home">
     <section class="hero">
       <div class="wrap">
         <div class="hero-text">
           <h1>The news, delivered to your Linux desktop.</h1>
           <p class="lead">Paperboy is a free news app that puts the big outlets, your own RSS feeds and your local headlines on one front page. You can also follow your teams' scores, subscribe to podcasts and read your own magazines.</p>
-          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.1a/paperboy-0.15.1a-x86_64.AppImage">Download the AppImage</a>
-          <p class="edition"><b>v0.15.1a</b> Current release</p>
-          <p class="hero-small">8.5 MB, for 64-bit PCs (x86_64). <a href="#download">What it needs</a></p>
+          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.2a/paperboy-0.15.2a-x86_64.AppImage" data-release-link="download">Download the AppImage</a>
+          <p class="edition"><b data-release="tag">v0.15.2a</b> Current release</p>
+          <p class="hero-small"><span data-release="size">5.1 MB</span>, for 64-bit PCs (x86_64). <a href="#download">What it needs</a></p>
         </div>
         <figure class="hero-shot shot"><img src="assets/front-page.webp" width="1477" height="925" alt="Paperboy's Front Page, with a featured story and trending stories beside a sidebar of categories"></figure>
       </div>
@@ -178,8 +180,12 @@
     </section>
 
     <section class="section wrap" id="new">
-      <div class="heading"><h2>New in 0.15</h2></div>
+      <div class="heading"><h2>New in <span data-release="series">0.15</span></h2></div>
       <dl class="releases">
+        <div>
+          <dt>0.15.2a <time datetime="2026-12-19">December 19, 2026</time></dt>
+          <dd>Feeds you've asked to be notified about now reach you sooner, a new page lets you see and choose everything that notifies you in one place, and feeds Paperboy generates from websites are more complete and more reliable. This is also the first version shipped as an optimized release build, so Paperboy should feel faster.</dd>
+        </div>
         <div>
           <dt>0.15.1a <time datetime="2026-12-19">December 19, 2026</time></dt>
           <dd>Notifications now appear on GNOME with the AppImage, and each one shows the logo or cover art of where it came from.</dd>
@@ -197,15 +203,15 @@
         <div class="get">
           <h2>Get Paperboy</h2>
           <p class="get-intro">It's one file, an AppImage, with nothing to install. Download it, make it runnable and open it.</p>
-          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.1a/paperboy-0.15.1a-x86_64.AppImage">Download v0.15.1a</a>
-          <p class="file">paperboy-0.15.1a-x86_64.AppImage<br>8.5 MB, <a href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.1a/paperboy-0.15.1a-x86_64.AppImage.sha256">SHA-256 checksum</a></p>
+          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.2a/paperboy-0.15.2a-x86_64.AppImage" data-release-link="download">Download <span data-release="tag">v0.15.2a</span></a>
+          <p class="file"><span data-release="file">paperboy-0.15.2a-x86_64.AppImage</span><br><span data-release="size">5.1 MB</span>, <a href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.2a/paperboy-0.15.2a-x86_64.AppImage.sha256" data-release-link="checksum">SHA-256 checksum</a></p>
           <p class="alpha"><b>Paperboy is alpha software.</b> It works, but expect rough edges. If you hit one, <a href="https://github.com/thecalamityjoe87/paperboy/issues" target="_blank" rel="noopener">open an issue</a>.</p>
         </div>
         <div class="run">
           <h3>Run it</h3>
           <p>In your file manager, open the file's Properties, allow it to run as a program, then double-click it. Or in a terminal:</p>
-          <pre tabindex="0"><code>chmod +x paperboy-0.15.1a-x86_64.AppImage
-./paperboy-0.15.1a-x86_64.AppImage</code></pre>
+          <pre tabindex="0"><code>chmod +x <span data-release="file">paperboy-0.15.2a-x86_64.AppImage</span>
+./<span data-release="file">paperboy-0.15.2a-x86_64.AppImage</span></code></pre>
           <h3>What you need</h3>
           <p>The download is small because it uses the libraries already on your system:</p>
           <ul>
@@ -228,6 +234,6 @@
     </div>
   </footer>
 
-  <script src="assets/script.js?v=2"></script>
+  <script src="assets/script.js?v=3"></script>
 </body>
 </html>
