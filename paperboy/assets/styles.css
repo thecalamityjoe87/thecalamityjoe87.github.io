@@ -123,10 +123,12 @@ a:hover{text-decoration-thickness:2px}
 .sports-shots p{margin:18px 0 0}
 #sports{padding-bottom:104px}
 
+.podcast-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+
 /* column widths follow the shots' proportions, so both come out the same height */
 .notification-shots{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1.46fr);gap:32px;align-items:start}
-.notification-shots figcaption{margin-top:16px}
-.notification-shots b{display:block;font-size:1.15rem;font-weight:800}
+.podcast-shots figcaption,.notification-shots figcaption{margin-top:16px}
+.podcast-shots b,.notification-shots b{display:block;font-size:1.15rem;font-weight:800}
 
 .navy{background:var(--navy);color:#dce7f5}
 .navy h2{color:#fff}
@@ -198,7 +200,7 @@ code{font-family:ui-monospace,"Adwaita Mono","DejaVu Sans Mono",Menlo,monospace;
   .section + .section::before{margin-bottom:40px}
   #sports{padding-bottom:68px}
   .lead{font-size:1.1rem}
-  .columns,.clippings,.sports-shots,.notification-shots,.magazine-shots,.releases > div{grid-template-columns:minmax(0,1fr)}
+  .columns,.clippings,.sports-shots,.podcast-shots,.notification-shots,.magazine-shots,.releases > div{grid-template-columns:minmax(0,1fr)}
   .columns{gap:22px}
   .api{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:36px}
   .columns > div{padding:0;border-left:0}
