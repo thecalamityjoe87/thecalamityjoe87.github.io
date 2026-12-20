@@ -16,6 +16,24 @@
     Object.keys(links).forEach(function(id){ var s = document.getElementById(id); if(s) obs.observe(s); });
   }
 
+  // --- The languages drift past in two rows ---
+  var languages = document.querySelector('.languages');
+  if(languages){
+    var names = Array.from(languages.querySelectorAll('p span'));
+    var half = Math.ceil(names.length / 2);
+    var ticker = document.createElement('div');
+    ticker.className = 'ticker';
+    ticker.setAttribute('aria-hidden', 'true'); // the list itself is still there to be read
+    [names.slice(0, half), names.slice(half)].forEach(function(rowNames){
+      var row = document.createElement('div');
+      row.className = 'ticker-row';
+      for(var copy = 0; copy < 3; copy++) rowNames.forEach(function(name){ row.appendChild(name.cloneNode(true)); });
+      ticker.appendChild(row);
+    });
+    languages.appendChild(ticker);
+    languages.classList.add('ticking');
+  }
+
   // --- Version, download links and release list come from GitHub ---
   // On any failure the page keeps what's written in index.html.
   if(window.fetch) fetch('https://api.github.com/repos/thecalamityjoe87/paperboy/releases?per_page=20')

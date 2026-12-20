@@ -110,6 +110,23 @@ a:hover{text-decoration-thickness:2px}
 .languages{margin-top:64px;padding-top:28px;border-top:1px solid var(--rule)}
 .languages h3{margin-bottom:14px}
 .languages p{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0;font-size:1.18rem;font-weight:500;color:var(--soft)}
+/* script.js copies the list into two rows that drift past each other like a news ticker.
+   The plain list stays for screen readers, and for anyone who prefers less motion. */
+.ticker{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .languages.ticking p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .ticker{
+    display:block;overflow:hidden;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);
+  }
+  .ticker-row{display:flex;width:max-content;font-size:2rem;font-weight:800;letter-spacing:-.01em;line-height:1.7;white-space:nowrap;color:var(--navy);animation:ticker 60s linear infinite}
+  .ticker-row + .ticker-row{color:var(--blue);animation-duration:72s;animation-direction:reverse}
+  .ticker-row span{flex:none;margin-right:44px}
+  .ticker:hover .ticker-row{animation-play-state:paused}
+}
+/* a row holds three copies of its names, so moving by one copy loops without a jump */
+@keyframes ticker{to{transform:translateX(calc(-100% / 3))}}
 
 .band{padding:104px 0}
 .pale{background:var(--pale)}
@@ -206,6 +223,8 @@ code{font-family:ui-monospace,"Adwaita Mono","DejaVu Sans Mono",Menlo,monospace;
   .columns > div{padding:0;border-left:0}
   .releases > div{gap:8px}
   .languages p{font-size:1.05rem;gap:4px 18px}
+  .ticker-row{font-size:1.5rem}
+  .ticker-row span{margin-right:30px}
   .yellow .btn{display:block;text-align:center;padding:20px}
   .run{padding:26px 22px}
   .shot img{border-radius:8px}
