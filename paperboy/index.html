@@ -16,7 +16,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css?v=10">
+  <link rel="stylesheet" href="assets/styles.css?v=11">
+  <noscript><style>.topics,.topics-hint,.topic-feeds{display:none}</style></noscript>
 </head>
 <body id="top">
   <a class="skip" href="#home">Skip to content</a>
@@ -27,6 +28,8 @@
       <nav class="top-nav" aria-label="Main">
         <div class="nav-group">
           <a class="nav-section" href="#front-page">Front page</a>
+          <a class="nav-section" href="#daily-brief">Daily Brief</a>
+          <a class="nav-section" href="#discover">Discover</a>
           <a class="nav-section" href="#local">Local</a>
           <a class="nav-section" href="#reading">Reading</a>
           <a class="nav-section" href="#sports">Sports</a>
@@ -45,10 +48,10 @@
       <div class="wrap">
         <div class="hero-text">
           <h1>The news, delivered to your Linux desktop.</h1>
-          <p class="lead">Paperboy is a free news app that puts the big outlets, your own RSS feeds and your local headlines on one front page. You can also follow your teams' scores, subscribe to podcasts and read your own magazines.</p>
-          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.2a/paperboy-0.15.2a-x86_64.AppImage" data-release-link="download">Download the AppImage</a>
-          <p class="edition"><b data-release="tag">v0.15.2a</b> Current release</p>
-          <p class="hero-small"><span data-release="size">5.1 MB</span>, for 64-bit PCs (x86_64). <a href="#download">What it needs</a></p>
+          <p class="lead">Paperboy is a free news app that puts the big outlets, your own RSS feeds and your local headlines on one front page, and sums up the day in a Daily Brief. You can also follow your teams' scores, subscribe to podcasts and read your own magazines.</p>
+          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.17.0b/paperboy-0.17.0b-x86_64.AppImage" data-release-link="download">Download the AppImage</a>
+          <p class="edition"><b data-release="tag">v0.17.0b</b> Current release</p>
+          <p class="hero-small"><span data-release="size">5.9 MB</span>, for 64-bit PCs (x86_64). <a href="#download">What it needs</a></p>
         </div>
         <figure class="hero-shot shot"><img src="assets/front-page.webp" width="1477" height="925" alt="Paperboy's Front Page, with a featured story and trending stories beside a sidebar of categories"></figure>
       </div>
@@ -84,6 +87,54 @@
       </div>
     </section>
 
+    <section class="section wrap" id="daily-brief">
+      <div class="beside flip">
+        <figure class="shot"><img src="assets/daily-brief.webp" width="1371" height="879" alt="The Daily Brief, with market prices, final scores and new podcast episodes above a You're all caught up message" loading="lazy"></figure>
+        <div class="text">
+          <h2>Daily Brief</h2>
+          <p>Catch up on the day in one page: up to five top stories from your country's news, then the markets, the latest scores and new episodes of your podcasts.</p>
+          <p>A new brief is ready at 7 each morning, or whenever you choose. Leave out the parts you don't want, and read it offline once it's there.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="discover">
+      <div class="heading">
+        <h2>Discover Feeds</h2>
+        <p>Find your next favorite site. Start with a floating topic card, from gaming to gardening, and see the feeds that cover it.</p>
+      </div>
+      <!-- topics.js fills this with the app's floating topic cards -->
+      <div class="topics" role="group" aria-label="Topics to discover"></div>
+      <p class="topics-hint">This is how the cards move in the app. Pick one to see a few of its feeds.</p>
+      <div class="topic-feeds" aria-live="polite"></div>
+      <div class="beside flip in-app">
+        <figure class="shot"><img src="assets/discover-feeds.webp" width="1800" height="1034" alt="Discover Feeds, with overlapping picture cards for topics like space, cooking and travel above a row of world news sites" loading="lazy"></figure>
+        <dl>
+          <div><dt>Browse</dt><dd>Look through feeds picked for Paperboy, sorted by subject.</dd></div>
+          <div><dt>Around the world</dt><dd>See news sites from other countries, and in your own language.</dd></div>
+          <div><dt>Search</dt><dd>Look for a site or a subject, in the language you choose.</dd></div>
+          <div><dt>Try it first</dt><dd>Read a feed's latest headlines before you follow it.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section wrap" id="getting-around">
+      <div class="beside flip">
+        <figure class="shot"><img src="assets/compact-sidebar.webp" width="1800" height="1130" alt="The Front Page with the sidebar shrunk to a strip of icons, and Back and Forward buttons at the top of the window" loading="lazy"></figure>
+        <div class="text">
+          <h2>Getting around</h2>
+          <p>Move through Paperboy the way you move through a web browser, by button, keyboard, mouse or swipe.</p>
+          <p>When you want more room for the news, shrink the sidebar to a strip of icons.</p>
+        </div>
+      </div>
+      <dl class="columns">
+        <div><dt>Back and Forward</dt><dd>Use the buttons at the top of the window, Alt with the arrow keys, or the side buttons on your mouse.</dd></div>
+        <div><dt>Swipe</dt><dd>Swipe with two fingers on a touchpad, or from the edge of a touchscreen. The page follows your fingers.</dd></div>
+        <div><dt>Right where you were</dt><dd>Go back to a page and it's at the same spot, showing the same stories, with no reloading.</dd></div>
+        <div><dt>Compact sidebar</dt><dd>Press F9 to switch between full and compact. Dots on the icons still show what's new.</dd></div>
+      </dl>
+    </section>
+
     <section class="section wrap" id="local">
       <div class="beside flip">
         <figure class="shot"><img src="assets/local.webp" width="850" height="540" alt="Local news for New York, with the current temperature, the day's high and low, and a featured story" loading="lazy"></figure>
@@ -103,9 +154,9 @@
       <div class="wrap">
         <div class="heading">
           <h2>Reading</h2>
-          <p>Articles open inside Paperboy in a plain reader view, where you set the text size, font and colors. Open the original page instead and the built-in ad blocker cleans it up.</p>
+          <p>Articles open inside Paperboy in a plain reader view, where you set the text size, font and colors. If a story's text can't be pulled out, you get its web page instead, with the built-in ad blocker cleaning it up.</p>
         </div>
-        <figure class="shot"><img src="assets/reader.webp" width="1160" height="712" alt="An article from The Verge open in reader view" loading="lazy"></figure>
+        <figure class="shot"><img src="assets/reader.webp?v=2" width="1800" height="1129" alt="A Mashable article open in reader view, with a preview of the next article at the right edge" loading="lazy"></figure>
         <div class="clippings">
           <figure>
             <div class="shot"><img src="assets/video.webp" width="793" height="466" alt="A news video playing over the article it belongs to" loading="lazy"></div>
@@ -116,6 +167,7 @@
             <figcaption><b>Notes</b> Attach a formatted note to any article. They're all collected on a Notes page.</figcaption>
           </figure>
           <div class="also">
+            <p><b>Next article</b> Go straight to the next story without closing the reader. Point at the arrow on either edge to see what's coming, or use the arrow keys.</p>
             <p><b>Comments</b> Read the discussion in a side pane, on sites that use Disqus, Coral, OpenWeb or Viafoura, and on Hacker News.</p>
             <p><b>Look it up</b> Right-click a word for its definition, or a phrase to search for it.</p>
           </div>
@@ -145,8 +197,8 @@
       </div>
       <div class="podcast-shots">
         <figure>
-          <div class="shot"><img src="assets/find-podcasts.webp" width="1480" height="976" alt="Find Podcasts, with a Start Listening row of shows above a row of technology podcasts" loading="lazy"></div>
-          <figcaption><b>Find Podcasts</b> Browse by category or search for a show, and listen before you subscribe.</figcaption>
+          <div class="shot"><img src="assets/find-podcasts.webp" width="1480" height="976" alt="The podcast discovery page, with a Start Listening row of shows above a row of technology podcasts" loading="lazy"></div>
+          <figcaption><b>Discover Podcasts</b> Browse by category or search for a show, and listen before you subscribe.</figcaption>
         </figure>
         <figure>
           <div class="shot"><img src="assets/my-library.webp" width="1480" height="977" alt="My Library, with four episodes lined up under Up Next and a grid of subscribed shows below" loading="lazy"></div>
@@ -163,7 +215,7 @@
       <div class="notification-shots">
         <figure>
           <div class="shot"><img src="assets/notifications.webp" width="540" height="459" alt="Three Paperboy notifications: a new Up First episode, three new articles from Ars Technica, and breaking news from BBC News" loading="lazy"></div>
-          <figcaption><b>You decide what gets your attention.</b> Get new podcast episodes, the RSS feeds you pick, and breaking news when several major outlets report the same story. Set quiet hours for when you don't want any.</figcaption>
+          <figcaption><b>You decide what gets your attention.</b> Get your Daily Brief, new podcast episodes, the feeds and categories you pick, and breaking news when several major outlets report the same story. Set quiet hours for when you don't want any.</figcaption>
         </figure>
         <figure>
           <div class="shot"><img src="assets/tray.webp" width="805" height="551" alt="Paperboy's tray menu, with five Front Page headlines above Resume podcast, Refresh news, Open Paperboy and Quit" loading="lazy"></div>
@@ -186,19 +238,11 @@
     </section>
 
     <section class="section wrap" id="new">
-      <div class="heading"><h2>New in <span data-release="series">0.15</span></h2></div>
+      <div class="heading"><h2>New in <span data-release="series">0.17</span></h2></div>
       <dl class="releases">
         <div>
-          <dt>0.15.2a <time datetime="2026-12-19">December 19, 2026</time></dt>
-          <dd>Feeds you've asked to be notified about now reach you sooner, a new page lets you see and choose everything that notifies you in one place, and feeds Paperboy generates from websites are more complete and more reliable. This is also the first version shipped as an optimized release build, so Paperboy should feel faster.</dd>
-        </div>
-        <div>
-          <dt>0.15.1a <time datetime="2026-12-19">December 19, 2026</time></dt>
-          <dd>Notifications now appear on GNOME with the AppImage, and each one shows the logo or cover art of where it came from.</dd>
-        </div>
-        <div>
-          <dt>0.15.0a <time datetime="2026-12-19">December 19, 2026</time></dt>
-          <dd>Notifications for podcasts, RSS feeds and breaking news, quiet hours, and the option to keep running in the background with a tray icon.</dd>
+          <dt>0.17.0b <time datetime="2026-12-25">December 25, 2026</time></dt>
+          <dd>Discover Feeds helps you find new sites to follow, by subject, by country and language, or by search. The sidebar can now shrink to a strip of icons, and the reader shows the full text of more articles, with new arrows for moving between them. Feeds get better names and logos, more articles show their pictures, and podcasts keep working when you're offline or the server is busy.</dd>
         </div>
       </dl>
       <p class="more"><a href="https://github.com/thecalamityjoe87/paperboy/releases" target="_blank" rel="noopener">All release notes</a></p>
@@ -209,15 +253,15 @@
         <div class="get">
           <h2>Get Paperboy</h2>
           <p class="get-intro">It's one file, an AppImage, with nothing to install. Download it, make it executable and open it.</p>
-          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.2a/paperboy-0.15.2a-x86_64.AppImage" data-release-link="download">Download <span data-release="tag">v0.15.2a</span></a>
-          <p class="file"><span data-release="file">paperboy-0.15.2a-x86_64.AppImage</span><br><span data-release="size">5.1 MB</span>, <a href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.15.2a/paperboy-0.15.2a-x86_64.AppImage.sha256" data-release-link="checksum">SHA-256 checksum</a></p>
+          <a class="btn" href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.17.0b/paperboy-0.17.0b-x86_64.AppImage" data-release-link="download">Download <span data-release="tag">v0.17.0b</span></a>
+          <p class="file"><span data-release="file">paperboy-0.17.0b-x86_64.AppImage</span><br><span data-release="size">5.9 MB</span>, <a href="https://github.com/thecalamityjoe87/paperboy/releases/download/v0.17.0b/paperboy-0.17.0b-x86_64.AppImage.sha256" data-release-link="checksum">SHA-256 checksum</a></p>
           <p class="alpha"><b>Paperboy is beta software.</b> It works, but expect rough edges. If you hit one, <a href="https://github.com/thecalamityjoe87/paperboy/issues" target="_blank" rel="noopener">open an issue</a>.</p>
         </div>
         <div class="run">
           <h3>Run it</h3>
           <p>In your file manager, open the file's Properties, allow it to run as a program, then double-click it. Or in a terminal:</p>
-          <pre tabindex="0"><code>chmod +x <span data-release="file">paperboy-0.15.2a-x86_64.AppImage</span>
-./<span data-release="file">paperboy-0.15.2a-x86_64.AppImage</span></code></pre>
+          <pre tabindex="0"><code>chmod +x <span data-release="file">paperboy-0.17.0b-x86_64.AppImage</span>
+./<span data-release="file">paperboy-0.17.0b-x86_64.AppImage</span></code></pre>
           <h3>What you need</h3>
           <p>The download is small because it uses the libraries already on your system:</p>
           <ul>
@@ -241,5 +285,6 @@
   </footer>
 
   <script src="assets/script.js?v=4"></script>
+  <script src="assets/topics.js?v=1"></script>
 </body>
 </html>
