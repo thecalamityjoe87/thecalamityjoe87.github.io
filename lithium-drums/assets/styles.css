@@ -290,7 +290,9 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 
 /* an index, grouped by style like the app's preset menu, read down two columns */
 .preset-index{columns:2;column-gap:56px;column-rule:1px solid var(--border);max-width:1060px;margin:0 auto}
-.preset-index.filtered{columns:1;max-width:620px}
+.preset-index.filtered{columns:1}
+.preset-index.filtered ul{columns:2;column-gap:56px}
+.preset-index li{break-inside:avoid}
 .preset-group{break-inside:avoid;padding-bottom:26px}
 .preset-group[hidden]{display:none}
 .preset-group-name{
@@ -314,7 +316,7 @@ h1,h2,h3{font-family:var(--condensed);font-weight:700;letter-spacing:0}
 .preset-how-item p{margin:0;color:var(--muted);font-size:0.95rem;line-height:1.55}
 
 @media (max-width:900px){
-  .preset-index{columns:1}
+  .preset-index,.preset-index.filtered ul{columns:1}
   .preset-how{grid-template-columns:1fr;gap:18px}
 }
 @media (max-width:640px){

@@ -66,20 +66,24 @@
   (function(){
     var chips = Array.prototype.slice.call(document.querySelectorAll('.preset-filter .chip-btn'));
     var groups = Array.prototype.slice.call(document.querySelectorAll('.preset-group'));
+    if(!chips.length) return;
+    // start on the style marked active: all of them at once is a very long list
+    show(chips.filter(function(c){ return c.classList.contains('active'); })[0] || chips[0]);
     chips.forEach(function(chip){
-      chip.addEventListener('click', function(){
-        var f = chip.getAttribute('data-filter');
-        chips.forEach(function(c){
-          var on = c === chip;
-          c.classList.toggle('active', on);
-          c.setAttribute('aria-pressed', on ? 'true' : 'false');
-        });
-        if(groups.length) groups[0].parentNode.classList.toggle('filtered', f !== 'all');
-        groups.forEach(function(group){
-          group.hidden = !(f === 'all' || group.getAttribute('data-group') === f);
-        });
-      });
+      chip.addEventListener('click', function(){ show(chip); });
     });
+    function show(chip){
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function(c){
+        var on = c === chip;
+        c.classList.toggle('active', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if(groups.length) groups[0].parentNode.classList.toggle('filtered', f !== 'all');
+      groups.forEach(function(group){
+        group.hidden = !(f === 'all' || group.getAttribute('data-group') === f);
+      });
+    }
   })();
 
   // --- Point visitors at the download for the system they're on ---
